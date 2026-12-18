@@ -1,0 +1,14 @@
+method,block,IoU,F1
+global Otsu,-,0.1008,0.1831
+adaptive mean,11,0.1634,0.281
+adaptive Gaussian,11,0.1503,0.2613
+Sauvola,11,0.998,0.999
+adaptive mean,25,0.1786,0.3031
+adaptive Gaussian,25,0.1569,0.2713
+Sauvola,25,0.9986,0.9993
+adaptive mean,51,0.2005,0.334
+adaptive Gaussian,51,0.1689,0.289
+Sauvola,51,0.9984,0.9992
+adaptive mean,101,0.2116,0.3493
+adaptive Gaussian,101,0.1866,0.3146
+Sauvola,101,0.9979,0.9989

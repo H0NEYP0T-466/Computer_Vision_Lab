@@ -1,0 +1,160 @@
+[{"stream_name":"stderr","time":7.860163647,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.860228511,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.860233677,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.860236677,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.476060122,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.476109545,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.476116371,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.476124628,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":22.382767976,"data":"torch 2.11.0+cu130 | torchvision 0.26.0+cu130 | device: cuda\n"}
+,{"stream_name":"stderr","time":22.704690386,"data":"\r  0%|          | 0.00/9.91M [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":22.809415926,"data":"\r  0%|          | 0.00/9.91M [00:00\u003c?, ?B/s]\r  2%|▏         | 164k/9.91M [00:00\u003c00:06, 1.57MB/s]\n"}
+,{"stream_name":"stderr","time":22.917713438,"data":"\r  2%|▏         | 164k/9.91M [00:00\u003c00:06, 1.57MB/s]\r 20%|██        | 2.03M/9.91M [00:00\u003c00:00, 10.9MB/s]\n"}
+,{"stream_name":"stderr","time":22.984638304,"data":"\r 20%|██        | 2.03M/9.91M [00:00\u003c00:00, 10.9MB/s]\r100%|██████████| 9.91M/9.91M [00:00\u003c00:00, 35.5MB/s]\n"}
+,{"stream_name":"stderr","time":23.009521662,"data":"\r100%|██████████| 9.91M/9.91M [00:00\u003c00:00, 35.5MB/s]\n"}
+,{"stream_name":"stderr","time":23.009540986,"data":"\n"}
+,{"stream_name":"stderr","time":23.009545313,"data":"\n"}
+,{"stream_name":"stderr","time":23.525044035,"data":"\r  0%|          | 0.00/28.9k [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":23.552933532,"data":"\r  0%|          | 0.00/28.9k [00:00\u003c?, ?B/s]\r100%|██████████| 28.9k/28.9k [00:00\u003c00:00, 1.05MB/s]\n"}
+,{"stream_name":"stderr","time":23.725258776,"data":"\r100%|██████████| 28.9k/28.9k [00:00\u003c00:00, 1.05MB/s]\n"}
+,{"stream_name":"stderr","time":23.725289999,"data":"\n"}
+,{"stream_name":"stderr","time":23.725294929,"data":"\n"}
+,{"stream_name":"stderr","time":23.784708027,"data":"\r  0%|          | 0.00/1.65M [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":23.896332825,"data":"\r  0%|          | 0.00/1.65M [00:00\u003c?, ?B/s]\r  8%|▊         | 131k/1.65M [00:00\u003c00:01, 1.19MB/s]\n"}
+,{"stream_name":"stderr","time":24.007847807,"data":"\r  8%|▊         | 131k/1.65M [00:00\u003c00:01, 1.19MB/s]\r 87%|████████▋ | 1.44M/1.65M [00:00\u003c00:00, 7.42MB/s]\n"}
+,{"stream_name":"stderr","time":24.009597501,"data":"\r 87%|████████▋ | 1.44M/1.65M [00:00\u003c00:00, 7.42MB/s]\r100%|██████████| 1.65M/1.65M [00:00\u003c00:00, 7.36MB/s]\n"}
+,{"stream_name":"stderr","time":24.096908026,"data":"\r100%|██████████| 1.65M/1.65M [00:00\u003c00:00, 7.36MB/s]\n"}
+,{"stream_name":"stderr","time":24.096936213,"data":"\n"}
+,{"stream_name":"stderr","time":24.096942105,"data":"\n"}
+,{"stream_name":"stderr","time":24.268002189,"data":"\r  0%|          | 0.00/4.54k [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":24.26933816,"data":"\r  0%|          | 0.00/4.54k [00:00\u003c?, ?B/s]\r100%|██████████| 4.54k/4.54k [00:00\u003c00:00, 6.62MB/s]\n"}
+,{"stream_name":"stderr","time":24.469903172,"data":"\r100%|██████████| 4.54k/4.54k [00:00\u003c00:00, 6.62MB/s]\n"}
+,{"stream_name":"stderr","time":24.469940693,"data":"\n"}
+,{"stream_name":"stderr","time":24.469946194,"data":"\n"}
+,{"stream_name":"stdout","time":24.798198926,"data":"MNIST train/val: torch.Size([10000, 28, 28]) torch.Size([10000, 28, 28])\n"}
+,{"stream_name":"stdout","time":24.798228447,"data":"pixel tokens: torch.Size([10000, 196]) values: [0, 1, 2, 3]\n"}
+,{"stream_name":"stdout","time":25.120257937,"data":"no-mask   max |mine - SDPA| = 4.768e-07\n"}
+,{"stream_name":"stdout","time":25.120288996,"data":"causal    max |mine - SDPA| = 2.384e-07\n"}
+,{"stream_name":"stdout","time":25.120294189,"data":"SDPA boolean convention: True = allowed to attend\n"}
+,{"stream_name":"stdout","time":25.120298161,"data":"nn.MultiheadAttention boolean convention: True = blocked\n"}
+,{"stream_name":"stdout","time":25.120302065,"data":"padding   max |mine - SDPA| = 1.192e-07\n"}
+,{"stream_name":"stdout","time":25.120306142,"data":"fully-blocked row: any NaN = False | blocked row output all zero = True\n"}
+,{"stream_name":"stdout","time":25.120310155,"data":"\n"}
+,{"stream_name":"stdout","time":25.120313887,"data":"--- task1a_scaling_entropy ---\n"}
+,{"stream_name":"stdout","time":25.120319628,"data":" d_k  var_scores_unscaled  var_scores_scaled  entropy_bits_unscaled  entropy_bits_scaled\n"}
+,{"stream_name":"stdout","time":25.120323459,"data":"  16              16.3418             1.0214                 1.8908               5.3018\n"}
+,{"stream_name":"stdout","time":25.120329388,"data":"  64              66.6002             1.0406                 0.8724               5.3043\n"}
+,{"stream_name":"stdout","time":25.120333728,"data":" 256             256.3338             1.0013                 0.3860               5.3094\n"}
+,{"stream_name":"stdout","time":25.120338536,"data":"1024            1034.3827             1.0101                 0.1707               5.3021\n"}
+,{"stream_name":"stdout","time":25.120343554,"data":"table   -\u003e task1a_scaling_entropy.csv\n"}
+,{"stream_name":"stdout","time":25.323012614,"data":"figure  -\u003e task1a_entropy.png\n"}
+,{"stream_name":"stdout","time":25.488619717,"data":"\n"}
+,{"stream_name":"stdout","time":25.488667722,"data":"--- task1b_param_count ---\n"}
+,{"stream_name":"stdout","time":25.48867306,"data":"  d  counted  formula 4d^2+4d  match\n"}
+,{"stream_name":"stdout","time":25.488677218,"data":"  8      288              288   True\n"}
+,{"stream_name":"stdout","time":25.488680536,"data":" 64    16640            16640   True\n"}
+,{"stream_name":"stdout","time":25.488683864,"data":"256   263168           263168   True\n"}
+,{"stream_name":"stdout","time":25.488687468,"data":"768  2362368          2362368   True\n"}
+,{"stream_name":"stdout","time":25.48869095,"data":"table   -\u003e task1b_param_count.csv\n"}
+,{"stream_name":"stdout","time":25.488694932,"data":"output  max |mine - nn.MultiheadAttention| = 1.192e-07\n"}
+,{"stream_name":"stdout","time":25.488698606,"data":"weights max |mine - nn.MultiheadAttention| = 5.960e-08\n"}
+,{"stream_name":"stdout","time":25.488702306,"data":"heads permuted, Wo untouched : output changes by 1.261e+00\n"}
+,{"stream_name":"stdout","time":25.48870572,"data":"heads + matching Wo columns  : output changes by 1.017e+00 (invariant)\n"}
+,{"stream_name":"stdout","time":25.48870936,"data":"attention weights permuted consistently: 8.923e-01\n"}
+,{"stream_name":"stdout","time":25.523472469,"data":"permutation equivariance without positions: max |f(X[:,P]) - f(X)[:,P]| = 5.960e-08\n"}
+,{"stream_name":"stdout","time":25.52352659,"data":"with positional embedding added          : max diff = 5.960e-08 (equivariance broken)\n"}
+,{"stream_name":"stdout","time":26.375461522,"data":"N=   64     0.262 ms   attention matrix    0.016 MB\n"}
+,{"stream_name":"stdout","time":26.375488357,"data":"N=  256     0.290 ms   attention matrix    0.262 MB\n"}
+,{"stream_name":"stdout","time":26.375493622,"data":"N= 1024     0.395 ms   attention matrix    4.194 MB\n"}
+,{"stream_name":"stdout","time":26.375497975,"data":"N= 4096     4.828 ms   attention matrix   67.109 MB\n"}
+,{"stream_name":"stdout","time":26.375502189,"data":"\n"}
+,{"stream_name":"stdout","time":26.375506163,"data":"--- task1c_complexity ---\n"}
+,{"stream_name":"stdout","time":26.375510191,"data":" tokens  time_ms  attn_matrix_MB\n"}
+,{"stream_name":"stdout","time":26.375514258,"data":"     64   0.2617          0.0164\n"}
+,{"stream_name":"stdout","time":26.375518245,"data":"    256   0.2900          0.2621\n"}
+,{"stream_name":"stdout","time":26.375522306,"data":"   1024   0.3948          4.1943\n"}
+,{"stream_name":"stdout","time":26.375526275,"data":"   4096   4.8285         67.1089\n"}
+,{"stream_name":"stdout","time":26.375530316,"data":"table   -\u003e task1c_complexity.csv\n"}
+,{"stream_name":"stdout","time":26.375534782,"data":"fitted log-log exponent: 0.653 (expected ~2)\n"}
+,{"stream_name":"stdout","time":26.940182148,"data":"figure  -\u003e task1c_complexity.png\n"}
+,{"stream_name":"stdout","time":26.940229899,"data":"\n"}
+,{"stream_name":"stdout","time":26.940236468,"data":"--- task1c_tokens_224 ---\n"}
+,{"stream_name":"stdout","time":26.940241808,"data":" patch_size  tokens  attn_matrix_MB\n"}
+,{"stream_name":"stdout","time":26.940245962,"data":"         32      49           0.001\n"}
+,{"stream_name":"stdout","time":26.94025126,"data":"         16     196           0.003\n"}
+,{"stream_name":"stdout","time":26.940256435,"data":"          8     784           0.013\n"}
+,{"stream_name":"stdout","time":26.940260759,"data":"          4    3136           0.050\n"}
+,{"stream_name":"stdout","time":26.940265119,"data":"table   -\u003e task1c_tokens_224.csv\n"}
+,{"stream_name":"stdout","time":27.081781383,"data":"patchify/unpatchify round trip (patch 7): max |x - unpatchify(patchify(x))| = 0.000e+00\n"}
+,{"stream_name":"stdout","time":27.081808783,"data":"conv embedding vs linear on flattened patches: max diff = 2.897e+00\n"}
+,{"stream_name":"stdout","time":27.08181466,"data":"\n"}
+,{"stream_name":"stdout","time":27.081818864,"data":"--- task2a_patch_tables ---\n"}
+,{"stream_name":"stdout","time":27.081824138,"data":" image  patch  tokens_no_cls  tokens_with_cls  embedding_params\n"}
+,{"stream_name":"stdout","time":27.081828321,"data":"    28      4             49               50              3136\n"}
+,{"stream_name":"stdout","time":27.081832923,"data":"    28      7             16               17              9472\n"}
+,{"stream_name":"stdout","time":27.08183739,"data":"    28     14              4                5             37696\n"}
+,{"stream_name":"stdout","time":27.081841961,"data":"   224      8            784              785            148224\n"}
+,{"stream_name":"stdout","time":27.081846275,"data":"   224     16            196              197            590592\n"}
+,{"stream_name":"stdout","time":27.081850813,"data":"   224     32             49               50           2360064\n"}
+,{"stream_name":"stdout","time":27.081855256,"data":"table   -\u003e task2a_patch_tables.csv\n"}
+,{"stream_name":"stdout","time":27.879072446,"data":"figure  -\u003e task2b_positional_similarity.png\n"}
+,{"stream_name":"stdout","time":27.879096868,"data":"\n"}
+,{"stream_name":"stdout","time":27.879100892,"data":"--- task2b_offset_dot ---\n"}
+,{"stream_name":"stdout","time":27.879104598,"data":" offset k  mean_dot  std_over_p  spread_max_min\n"}
+,{"stream_name":"stdout","time":27.879108224,"data":"        1   30.9168         0.0             0.0\n"}
+,{"stream_name":"stdout","time":27.879111836,"data":"        2   28.3039         0.0             0.0\n"}
+,{"stream_name":"stdout","time":27.879115488,"data":"        3   25.5870         0.0             0.0\n"}
+,{"stream_name":"stdout","time":27.879125582,"data":"        4   23.9344         0.0             0.0\n"}
+,{"stream_name":"stdout","time":27.879128276,"data":"        5   23.5040         0.0             0.0\n"}
+,{"stream_name":"stdout","time":27.879130578,"data":"        6   23.5594         0.0             0.0\n"}
+,{"stream_name":"stdout","time":27.879134206,"data":"        7   23.2643         0.0             0.0\n"}
+,{"stream_name":"stdout","time":27.879152857,"data":"        8   22.4139         0.0             0.0\n"}
+,{"stream_name":"stdout","time":27.879156654,"data":"table   -\u003e task2b_offset_dot.csv\n"}
+,{"stream_name":"stdout","time":28.066231254,"data":"cfg img=28 patch=7: hand 78,346 vs code 78,346 -\u003e match = True\n"}
+,{"stream_name":"stdout","time":28.64193952,"data":"cfg img=224 patch=32: hand 88,224,232 vs code 88,224,232 -\u003e match = True\n"}
+,{"stream_name":"stderr","time":32.039419672,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":32.040158268,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":32.040179284,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":32.040203816,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":32.040222928,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":32.040236466,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":32.040241156,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":32.04024574,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":32.040250035,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":32.040768445,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":32.040781896,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":32.04078662,"data":"Exception encountered at \"In [8]\":\n"}
+,{"stream_name":"stderr","time":32.040790759,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":32.040794822,"data":"ValueError                                Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":32.04079879,"data":"/tmp/ipykernel_23/4236861581.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":32.040803906,"data":"    127     hidden_dim=64, mlp_dim=128, num_classes=10)\n"}
+,{"stream_name":"stderr","time":32.040819654,"data":"    128 mine_small = ViT(img=28, patch=7, d=64, depth=2, heads=4, mlp=128, classes=10, cin=3)\n"}
+,{"stream_name":"stderr","time":32.040824182,"data":"--\u003e 129 savetable(copy_vit_weights(ref_small, mine_small), \"task2c_weight_mapping_small\")\n"}
+,{"stream_name":"stderr","time":32.040828514,"data":"    130 d_small = max_logit_diff(ref_small, mine_small, 28)\n"}
+,{"stream_name":"stderr","time":32.040832445,"data":"    131 print(f\"small reference : max |logit diff| over 8 random images = {d_small:.3e}\")\n"}
+,{"stream_name":"stderr","time":32.040836651,"data":"\n"}
+,{"stream_name":"stderr","time":32.040840304,"data":"/tmp/ipykernel_23/4236861581.py in copy_vit_weights(ref, mine)\n"}
+,{"stream_name":"stderr","time":32.040844611,"data":"     99     \"\"\"Copy every parameter of the torchvision reference into my ViT.\n"}
+,{"stream_name":"stderr","time":32.040848839,"data":"    100     Returns the mapping table.\"\"\"\n"}
+,{"stream_name":"stderr","time":32.040852815,"data":"--\u003e 101     mapping = build_vit_mapping(ref)\n"}
+,{"stream_name":"stderr","time":32.040856799,"data":"    102     rparams = dict(ref.named_parameters()); mparams = dict(mine.named_parameters())\n"}
+,{"stream_name":"stderr","time":32.040860862,"data":"    103     rows = []\n"}
+,{"stream_name":"stderr","time":32.040866537,"data":"\n"}
+,{"stream_name":"stderr","time":32.040874356,"data":"/tmp/ipykernel_23/4236861581.py in build_vit_mapping(ref)\n"}
+,{"stream_name":"stderr","time":32.040877044,"data":"     92                      \"self_attention.in_proj_bias\": \"attn.{qkv}.bias\"}\n"}
+,{"stream_name":"stderr","time":32.040879934,"data":"     93             if rest not in table:\n"}
+,{"stream_name":"stderr","time":32.040883468,"data":"---\u003e 94                 raise ValueError(f\"unmapped reference parameter: {name}\")\n"}
+,{"stream_name":"stderr","time":32.04090251,"data":"     95             mp[name] = base + table[rest]\n"}
+,{"stream_name":"stderr","time":32.040907432,"data":"     96     return mp\n"}
+,{"stream_name":"stderr","time":32.040911757,"data":"\n"}
+,{"stream_name":"stderr","time":32.040916343,"data":"ValueError: unmapped reference parameter: encoder.layers.encoder_layer_0.mlp.0.weight\n"}
+,{"stream_name":"stderr","time":32.040920862,"data":"\n"}
+,{"stream_name":"stderr","time":34.43639978,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":34.436431781,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":34.592063314,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":34.592087202,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":35.40656956,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":35.499433955,"data":"[NbConvertApp] Writing 98282 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":38.233839273,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":39.151179074,"data":"[NbConvertApp] Writing 677932 bytes to __results__.html\n"}
+]

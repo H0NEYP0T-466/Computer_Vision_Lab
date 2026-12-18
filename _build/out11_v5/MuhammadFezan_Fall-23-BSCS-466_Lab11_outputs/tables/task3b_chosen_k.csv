@@ -1,0 +1,11 @@
+image,feature space,elbow k,best silhouette k,best DB k
+astronaut,RGB,3,2,2
+astronaut,Lab,3,3,3
+astronaut,Lab+pos(0.1),3,3,3
+astronaut,Lab+pos(0.5),3,3,3
+astronaut,Lab+pos(2.0),4,4,4
+coffee,RGB,4,4,4
+coffee,Lab,4,2,2
+coffee,Lab+pos(0.1),4,2,2
+coffee,Lab+pos(0.5),4,2,6
+coffee,Lab+pos(2.0),4,4,4

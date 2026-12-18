@@ -1,0 +1,4 @@
+training,k,val_MSE,final_train_loss
+full BPTT (k = 30),30,1.135229,0.059255
+truncated k = 10,10,1.135229,0.086863
+truncated k = 5,5,1.135229,0.091845

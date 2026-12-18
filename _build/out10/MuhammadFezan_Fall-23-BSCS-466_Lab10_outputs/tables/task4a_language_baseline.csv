@@ -1,0 +1,2 @@
+model,exact_match,triple_exact,colour_acc,shape_acc,pos_acc
+language-only baseline,0.007,0.007,0.039,0.1432,0.3793

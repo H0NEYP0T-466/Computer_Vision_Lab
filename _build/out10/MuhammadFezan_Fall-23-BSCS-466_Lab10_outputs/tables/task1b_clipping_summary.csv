@@ -1,0 +1,3 @@
+setting,largest_gradient_norm,final_loss
+with clipping,2.272163307130769,0.06393700110295221
+without clipping,2.272163307130769,0.06201395102348402

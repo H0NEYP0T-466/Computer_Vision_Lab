@@ -1,0 +1,67 @@
+[{"stream_name":"stderr","time":9.778111412,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.77816707,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.778174626,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.778179845,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.633958159,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.633999125,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.63400599,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.634011132,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":16.659008641,"data":"OpenCV 4.14.0 | output: /content/MuhammadFezan_Fall-23-BSCS-466_Lab11_outputs\n"}
+,{"stream_name":"stdout","time":17.472254998,"data":"coins (303, 384) | page (191, 384) | astronaut (512, 512, 3) | coffee (400, 600, 3) | chelsea (300, 451, 3)\n"}
+,{"stream_name":"stdout","time":17.823485322,"data":"\n"}
+,{"stream_name":"stdout","time":17.823524676,"data":"--- task1a_otsu_verification ---\n"}
+,{"stream_name":"stdout","time":17.823530711,"data":"        image  otsu(mine)  otsu(skimage)  otsu(cv2)  binary diff vs skimage %  binary diff vs cv2 %\n"}
+,{"stream_name":"stdout","time":17.823535655,"data":"        coins         107            107        107                       0.0                   0.0\n"}
+,{"stream_name":"stdout","time":17.823540457,"data":"synth(seed=0)         133            133        133                       0.0                   0.0\n"}
+,{"stream_name":"stdout","time":17.823545348,"data":"synth(seed=1)         130            130        130                       0.0                   0.0\n"}
+,{"stream_name":"stdout","time":17.823548716,"data":"synth(seed=2)         135            135        135                       0.0                   0.0\n"}
+,{"stream_name":"stdout","time":17.823551952,"data":"synth(seed=3)         130            130        130                       0.0                   0.0\n"}
+,{"stream_name":"stdout","time":17.823558764,"data":"synth(seed=4)         137            137        137                       0.0                   0.0\n"}
+,{"stream_name":"stdout","time":17.823561972,"data":"table   -\u003e task1a_otsu_verification.csv\n"}
+,{"stream_name":"stdout","time":17.823565496,"data":"max |sigma_w^2 + sigma_b^2 - sigma_T^2| over every valid t, coins + 5 synth images: 5.457e-12\n"}
+,{"stream_name":"stdout","time":18.410203868,"data":"figure  -\u003e task1a_otsu_curve.png\n"}
+,{"stream_name":"stdout","time":18.410244183,"data":"multi-Otsu3 on gray astronaut: mine (68, 155), skimage [68, 155]\n"}
+,{"stream_name":"stdout","time":18.5769365,"data":"\n"}
+,{"stream_name":"stdout","time":18.576975743,"data":"--- task1b_local_verification ---\n"}
+,{"stream_name":"stdout","time":18.576981495,"data":"    method  block  diff vs cv2 %  diff vs skimage %\n"}
+,{"stream_name":"stdout","time":18.576986012,"data":"local mean     11         1.7433                NaN\n"}
+,{"stream_name":"stdout","time":18.576990357,"data":"   sauvola     11            NaN             0.0008\n"}
+,{"stream_name":"stdout","time":18.576995402,"data":"local mean     25         1.6742                NaN\n"}
+,{"stream_name":"stdout","time":18.577000474,"data":"   sauvola     25            NaN             0.0008\n"}
+,{"stream_name":"stdout","time":18.57702508,"data":"local mean     51         1.4825                NaN\n"}
+,{"stream_name":"stdout","time":18.577030228,"data":"   sauvola     51            NaN             0.0017\n"}
+,{"stream_name":"stdout","time":18.577034799,"data":"local mean    101         1.4200                NaN\n"}
+,{"stream_name":"stdout","time":18.577039773,"data":"   sauvola    101            NaN             0.0075\n"}
+,{"stream_name":"stdout","time":18.577044573,"data":"table   -\u003e task1b_local_verification.csv\n"}
+,{"stream_name":"stderr","time":19.41643072,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":19.417208002,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":19.417225928,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":19.417234213,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":19.417239896,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":19.417245461,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":19.417250163,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":19.417254831,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":19.417259682,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":19.417262663,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":19.417265641,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":19.417269083,"data":"Exception encountered at \"In [4]\":\n"}
+,{"stream_name":"stderr","time":19.417272158,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":19.417275205,"data":"TypeError                                 Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":19.417278236,"data":"/tmp/ipykernel_16/552282598.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":19.417281491,"data":"     76                        (\"adaptive Gaussian\", adaptive_gaussian),\n"}
+,{"stream_name":"stderr","time":19.41728465,"data":"     77                        (\"Sauvola\", lambda im, b: sauvola(im, b, 0.2, 128))]:\n"}
+,{"stream_name":"stderr","time":19.417287781,"data":"---\u003e 78         b = fun(text_img, block)\n"}
+,{"stream_name":"stderr","time":19.417290809,"data":"     79         rows.append({\"method\": label, \"block\": block, \"IoU\": iou(b, text_gt \u003e 0),\n"}
+,{"stream_name":"stderr","time":19.417294571,"data":"     80                      \"F1\": f1(b, text_gt \u003e 0)})\n"}
+,{"stream_name":"stderr","time":19.417297808,"data":"\n"}
+,{"stream_name":"stderr","time":19.417300615,"data":"TypeError: adaptive_gaussian() missing 1 required positional argument: 'C'\n"}
+,{"stream_name":"stderr","time":19.417303687,"data":"\n"}
+,{"stream_name":"stderr","time":22.559517009,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":22.559579071,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":22.77079876,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":22.770834204,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":23.726973954,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":23.848079709,"data":"[NbConvertApp] Writing 89469 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":27.3342584,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":28.477792574,"data":"[NbConvertApp] Writing 690454 bytes to __results__.html\n"}
+]

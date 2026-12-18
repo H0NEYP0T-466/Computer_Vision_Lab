@@ -1,0 +1,5 @@
+method,grad,binary_IoU,per_region_IoU
+seeded region growing,30,1.0,1.0
+Otsu + connected components,30,0.9988,
+seeded region growing,60,1.0,1.0
+Otsu + connected components,60,0.9272,

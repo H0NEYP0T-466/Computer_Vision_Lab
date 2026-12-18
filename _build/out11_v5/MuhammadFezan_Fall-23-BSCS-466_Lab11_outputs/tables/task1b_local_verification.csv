@@ -1,0 +1,9 @@
+method,block,max |mean diff| vs cv2,binary diff vs cv2 %,binary diff vs cv2 (float T) %,diff vs skimage %
+local mean,11,8e-06,0.0,1.743333,
+sauvola,11,,,,0.000833
+local mean,25,8e-06,0.0,1.674167,
+sauvola,25,,,,0.000833
+local mean,51,8e-06,0.0,1.4825,
+sauvola,51,,,,0.001667
+local mean,101,8e-06,0.0,1.42,
+sauvola,101,,,,0.0075

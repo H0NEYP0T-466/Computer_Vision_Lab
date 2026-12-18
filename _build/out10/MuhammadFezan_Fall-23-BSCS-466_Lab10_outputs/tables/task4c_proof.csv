@@ -1,0 +1,5 @@
+condition,exact_match,triple_exact,colour_acc,shape_acc,pos_acc
+language-only baseline (from a),0.007,0.007,0.039,0.1432,0.3793
+model (correct images),0.0,0.0,0.0,0.0,0.0
+model (shuffled images),0.0,0.0,0.0,0.0,0.0
+model (zero image feature),0.0,0.0,0.0,0.0,0.0

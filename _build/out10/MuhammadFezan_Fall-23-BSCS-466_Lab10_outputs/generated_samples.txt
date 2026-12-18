@@ -1,0 +1,79 @@
+===== T=0.2 =====
+JULIET:
+Why see the soul the son the more of the prounted
+To be the prouces of his bear of the seep
+The soul the son the with his properted the word
+The dead the soul the from the sould the suck of the lord.
+
+AUFIDIUS:
+I have we have so be the lord.
+
+BUCKINGHAM:
+My lord, and the bear the will his countreated the sonder his of his son
+The seep the lord to the dear the sould of the sent
+To the world of the 
+
+===== T=0.5 =====
+JULIET:
+Why lord, he with him the micester you hearth in mean,
+The selp and souce of my deaks the to and to him to grace we heart
+The bent to be the verond and his that my word
+All to the sont the sorr comes the bectleer as this lord
+With it is both and some to the ward
+And the cannot the peace to see the forther,
+Shall no perate the more the lang heart.
+
+BUCKINGHAM:
+My lord, they are reaty to dish to be 
+
+===== T=1.0 =====
+JULIET:
+You gedaw not, or do son you
+Inarn'ves my sword aalings king, to lighty
+Con here do your exmactlly:
+But my for were himen see all this by,
+Whree can din to wake oursie?
+
+ALY:
+'To broty these or fikes tate and stom the wake o
+From I word and man his were.
+
+GLUCESBET:
+Whos I lord thou hands: in is
+Ole nore, when he say nath well seed him,
+As have suchiof Gleady lotter, and will all twelp:
+To brow is
+
+===== T=1.5 =====
+JULIET:
+her, I gughmusnas.
+Tathaculi drenuex't lonsure!
+
+CORIONUS:
+Wents is ist
+Fil'd tid, My sleatac: whou epfentien,
+hes men will machare; if yo vouch:
+An, kmenthy Ladiuly: Lik!
+Fou sol. doy smerneli, afks! 
+TiRCKUS:
+Ne who,, God,
+As-O Divile To: gan'd! full: in my I :
+I lorps Gods his vilialius leed,
+I enishoust! I hasr sel to welf.
+
+First MALiRD:
+Notle trak chait.
+Lowes, ard wies-'grasy out our strake
+
+===== T=1.0, top-k=10 =====
+JULIET:
+You has weep. Who do somby make to you him; the centless must.
+I pray yak make the cumpices a mortle shall him wes shorse
+The beother a woirnt so an his prow'ce my word,
+And yet send you droung heart tath and ston
+Whick and a to a love helfel me most thou hay
+An all the canly incessed his,
+Mear and son. Your deak, I clast well seed him,
+As in then but if he whereing the musered they
+To coundry, bu
+

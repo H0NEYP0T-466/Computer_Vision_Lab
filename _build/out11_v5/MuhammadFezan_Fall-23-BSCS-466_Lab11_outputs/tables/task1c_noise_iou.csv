@@ -1,0 +1,13 @@
+sigma,pre-smoothing,IoU
+0,none,1.0
+0,Gaussian 1.5,0.992
+0,median 5,0.9893
+10,none,1.0
+10,Gaussian 1.5,0.9912
+10,median 5,0.9893
+20,none,0.823
+20,Gaussian 1.5,0.9866
+20,median 5,0.9869
+40,none,0.2154
+40,Gaussian 1.5,0.965
+40,median 5,0.9556

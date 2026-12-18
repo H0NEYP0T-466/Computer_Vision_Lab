@@ -1,0 +1,7 @@
+image,otsu(mine),otsu(skimage),otsu(cv2),binary diff vs skimage %,binary diff vs cv2 %
+coins,107,107,107,0.0,0.0
+synth(seed=0),133,133,133,0.0,0.0
+synth(seed=1),130,130,130,0.0,0.0
+synth(seed=2),135,135,135,0.0,0.0
+synth(seed=3),130,130,130,0.0,0.0
+synth(seed=4),137,137,137,0.0,0.0

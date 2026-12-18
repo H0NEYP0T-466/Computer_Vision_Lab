@@ -1,0 +1,5 @@
+d_k,var_scores_unscaled,var_scores_scaled,entropy_bits_unscaled,entropy_bits_scaled
+16,16.3418,1.0214,1.8908,5.3018
+64,66.6002,1.0406,0.8724,5.3043
+256,256.3338,1.0013,0.386,5.3094
+1024,1034.3827,1.0101,0.1707,5.3021

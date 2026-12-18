@@ -1,0 +1,9 @@
+gradient,formula,shape
+dL/dy_hat,(y_hat - y) / n,"(n, 1)"
+dL/dWhy,H_T^T @ dL/dy_hat,"(h, 1)"
+dL/dby,sum_n dL/dy_hat,"(1,)"
+dL/dh_t,(dL/dh_{t+1} @ Whh^T) * (1 - h_t^2),"(n, h)"
+dL/dWxh,sum_t x_t^T @ dz_t,"(d, h)"
+dL/dWhh,sum_t h_{t-1}^T @ dz_t,"(h, h)"
+dL/dbh,sum_n dz_t,"(h,)"
+dz_t,dL/dh_t * (1 - h_t^2),"(n, h)"

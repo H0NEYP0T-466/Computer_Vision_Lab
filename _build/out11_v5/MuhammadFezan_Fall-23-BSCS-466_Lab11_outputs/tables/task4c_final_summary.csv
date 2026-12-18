@@ -1,0 +1,5 @@
+method,mean_IoU,std_IoU,mean_ARI,std_ARI,mean_time_s,std_time_s
+multi-Otsu (gray),0.5145,0.2674,0.2581,0.1328,0.0102,0.0013
+k-means (Lab+pos),0.5782,0.1472,0.5147,0.2034,0.0952,0.0474
+SLIC + k-means (mean colours),0.793,0.2387,0.7282,0.3183,0.031,0.0012
+Mean Shift,0.9231,0.0306,0.91,0.0308,0.5236,0.2092

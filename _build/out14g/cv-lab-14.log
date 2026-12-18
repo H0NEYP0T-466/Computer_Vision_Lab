@@ -1,0 +1,303 @@
+[{"stream_name":"stderr","time":8.171060458,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.17115541,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.171160182,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.17116329,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.865070702,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.865107453,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.865129083,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.86513474,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":22.106420662,"data":"torch 2.11.0+cpu | numpy 2.1.3 | threads 4\n"}
+,{"stream_name":"stdout","time":22.106451468,"data":"output: /content/MuhammadFezan_Fall-23-BSCS-466_Lab14_outputs\n"}
+,{"stream_name":"stderr","time":22.62046984,"data":"\r  0%|          | 0.00/9.91M [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":22.743049128,"data":"\r  0%|          | 0.00/9.91M [00:00\u003c?, ?B/s]\r  1%|          | 98.3k/9.91M [00:00\u003c00:12, 809kB/s]\n"}
+,{"stream_name":"stderr","time":22.867222194,"data":"\r  1%|          | 98.3k/9.91M [00:00\u003c00:12, 809kB/s]\r  4%|▍         | 393k/9.91M [00:00\u003c00:05, 1.74MB/s]\n"}
+,{"stream_name":"stderr","time":22.991158353,"data":"\r  4%|▍         | 393k/9.91M [00:00\u003c00:05, 1.74MB/s]\r 13%|█▎        | 1.28M/9.91M [00:00\u003c00:02, 4.22MB/s]\n"}
+,{"stream_name":"stderr","time":23.115752728,"data":"\r 13%|█▎        | 1.28M/9.91M [00:00\u003c00:02, 4.22MB/s]\r 52%|█████▏    | 5.14M/9.91M [00:00\u003c00:00, 14.9MB/s]\n"}
+,{"stream_name":"stderr","time":23.180702286,"data":"\r 52%|█████▏    | 5.14M/9.91M [00:00\u003c00:00, 14.9MB/s]\r100%|██████████| 9.91M/9.91M [00:00\u003c00:00, 17.7MB/s]\n"}
+,{"stream_name":"stderr","time":23.191575024,"data":"\r100%|██████████| 9.91M/9.91M [00:00\u003c00:00, 17.7MB/s]\n"}
+,{"stream_name":"stderr","time":23.191609087,"data":"\n"}
+,{"stream_name":"stderr","time":23.191615425,"data":"\n"}
+,{"stream_name":"stderr","time":23.903899282,"data":"\r  0%|          | 0.00/28.9k [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":23.964278935,"data":"\r  0%|          | 0.00/28.9k [00:00\u003c?, ?B/s]\r100%|██████████| 28.9k/28.9k [00:00\u003c00:00, 485kB/s]\n"}
+,{"stream_name":"stderr","time":24.104738476,"data":"\r100%|██████████| 28.9k/28.9k [00:00\u003c00:00, 485kB/s]\n"}
+,{"stream_name":"stderr","time":24.104782134,"data":"\n"}
+,{"stream_name":"stderr","time":24.104788337,"data":"\n"}
+,{"stream_name":"stderr","time":24.423715495,"data":"\r  0%|          | 0.00/1.65M [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":24.544844249,"data":"\r  0%|          | 0.00/1.65M [00:00\u003c?, ?B/s]\r  6%|▌         | 98.3k/1.65M [00:00\u003c00:01, 818kB/s]\n"}
+,{"stream_name":"stderr","time":24.667072731,"data":"\r  6%|▌         | 98.3k/1.65M [00:00\u003c00:01, 818kB/s]\r 20%|█▉        | 328k/1.65M [00:00\u003c00:00, 1.45MB/s]\n"}
+,{"stream_name":"stderr","time":24.789353081,"data":"\r 20%|█▉        | 328k/1.65M [00:00\u003c00:00, 1.45MB/s]\r 85%|████████▌ | 1.41M/1.65M [00:00\u003c00:00, 4.84MB/s]\n"}
+,{"stream_name":"stderr","time":24.791529898,"data":"\r 85%|████████▌ | 1.41M/1.65M [00:00\u003c00:00, 4.84MB/s]\r100%|██████████| 1.65M/1.65M [00:00\u003c00:00, 4.49MB/s]\n"}
+,{"stream_name":"stderr","time":24.867897169,"data":"\r100%|██████████| 1.65M/1.65M [00:00\u003c00:00, 4.49MB/s]\n"}
+,{"stream_name":"stderr","time":24.867934599,"data":"\n"}
+,{"stream_name":"stderr","time":24.867971506,"data":"\n"}
+,{"stream_name":"stderr","time":25.279923259,"data":"\r  0%|          | 0.00/4.54k [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":25.281724832,"data":"\r  0%|          | 0.00/4.54k [00:00\u003c?, ?B/s]\r100%|██████████| 4.54k/4.54k [00:00\u003c00:00, 8.58MB/s]\n"}
+,{"stream_name":"stderr","time":25.480464558,"data":"\r100%|██████████| 4.54k/4.54k [00:00\u003c00:00, 8.58MB/s]\n"}
+,{"stream_name":"stderr","time":25.480515737,"data":"\n"}
+,{"stream_name":"stderr","time":25.480522379,"data":"\n"}
+,{"stream_name":"stdout","time":25.591683095,"data":"train (10000, 1, 28, 28) | val (10000, 1, 28, 28) | test (10000, 1, 28, 28) | pretrain pool (50000, 1, 28, 28)\n"}
+,{"stream_name":"stdout","time":25.742856410999998,"data":"\n"}
+,{"stream_name":"stdout","time":25.742889181,"data":"[    3.6s] Task 1a — confusion + metrics\n"}
+,{"stream_name":"stdout","time":25.742895566,"data":"per-class verification vs sklearn (5 random classes):\n"}
+,{"stream_name":"stdout","time":25.7428997,"data":"  precision  max |diff| = 0.00e+00  allclose=True\n"}
+,{"stream_name":"stdout","time":25.742908584,"data":"  recall     max |diff| = 0.00e+00  allclose=True\n"}
+,{"stream_name":"stdout","time":25.742913431,"data":"  f1         max |diff| = 0.00e+00  allclose=True\n"}
+,{"stream_name":"stdout","time":25.74291728,"data":"  fbeta      max |diff| = 1.11e-16  allclose=True\n"}
+,{"stream_name":"stdout","time":25.74292109,"data":"  specificity max |diff| = 0.00e+00 (from sklearn confusion matrix)\n"}
+,{"stream_name":"stdout","time":25.742925342,"data":"  global MCC: mine 0.752500 vs sklearn 0.752190  allclose=False\n"}
+,{"stream_name":"stdout","time":25.742929274,"data":"average verification vs sklearn:\n"}
+,{"stream_name":"stdout","time":25.742933436,"data":"  macro     max |diff| over P/R/F1/F2/MCC = 1.18e-03\n"}
+,{"stream_name":"stdout","time":25.74296511,"data":"  micro     max |diff| over P/R/F1/F2/MCC = 3.10e-04\n"}
+,{"stream_name":"stdout","time":25.742969455,"data":"  weighted  max |diff| over P/R/F1/F2/MCC = 1.04e-05\n"}
+,{"stream_name":"stdout","time":25.742973542,"data":"\n"}
+,{"stream_name":"stdout","time":25.742977272,"data":"--- task1a_accuracy_paradox ---\n"}
+,{"stream_name":"stdout","time":25.742985396,"data":"             predictor  accuracy  precision  recall  specificity     F1     F2   MCC\n"}
+,{"stream_name":"stdout","time":25.742989308,"data":"all-negative predictor     0.905     0.0000  0.0000       1.0000 0.0000 0.0000 0.000\n"}
+,{"stream_name":"stdout","time":25.742992244,"data":"         threshold 0.5     0.900     0.4809  0.6632       0.9249 0.5575 0.6164 0.511\n"}
+,{"stream_name":"stdout","time":25.742995068,"data":"table   -\u003e task1a_accuracy_paradox.csv\n"}
+,{"stream_name":"stdout","time":25.742998275,"data":"\n"}
+,{"stream_name":"stdout","time":25.743000862,"data":"accuracy paradox: the all-negative predictor reaches 90% accuracy with recall 0.0; at threshold 0.5 F1 = 0.558 and F2 = 0.616.\n"}
+,{"stream_name":"stdout","time":25.743003641,"data":"A screening programme should use F2 (or recall): a missed patient costs far\n"}
+,{"stream_name":"stdout","time":25.743006402,"data":"more than a false alarm, and F2 weights recall twice as much as precision.\n"}
+,{"stream_name":"stdout","time":25.791059602,"data":"\n"}
+,{"stream_name":"stdout","time":25.791092602,"data":"[    3.7s] Task 1b — ROC / PR / AUC\n"}
+,{"stream_name":"stdout","time":25.791098401,"data":"ROC check vs sklearn: max |fpr diff| 0.00e+00, max |tpr diff| 0.00e+00 (973 points, ties collapsed)\n"}
+,{"stream_name":"stdout","time":25.791102727,"data":"AUC (trapezoid, mine) 0.894469 vs sklearn 0.894469\n"}
+,{"stream_name":"stdout","time":25.791106811,"data":"AP  (step-wise, mine) 0.629491 vs sklearn 0.629491\n"}
+,{"stream_name":"stdout","time":25.873222615,"data":"\n"}
+,{"stream_name":"stdout","time":25.873259335,"data":"AUC three ways: trapezoid 0.894469 | ranks 0.894469 | pairwise 0.894469 (P(pos\u003eneg)=76902, ties=0)\n"}
+,{"stream_name":"stdout","time":25.873264627,"data":"Why they agree: with ties collapsed, the ROC trapezoid between two score\n"}
+,{"stream_name":"stdout","time":25.873282933,"data":"levels counts a tied pair as one half of a correctly ordered pair, which is\n"}
+,{"stream_name":"stdout","time":25.873287957,"data":"exactly the Mann-Whitney statistic; the rank formula is its closed form:\n"}
+,{"stream_name":"stdout","time":25.873293426,"data":"AUC = (sum of positive ranks - P(P+1)/2) / (P*N).\n"}
+,{"stream_name":"stdout","time":25.873297783,"data":"\n"}
+,{"stream_name":"stdout","time":25.873302384,"data":"one-vs-rest macro AUC: mine 0.838204 vs sklearn 0.838204 allclose=True\n"}
+,{"stream_name":"stdout","time":25.873307049,"data":"\n"}
+,{"stream_name":"stdout","time":25.873311157,"data":"Youden's J: threshold 0.463 (TPR 0.779, FPR 0.124)\n"}
+,{"stream_name":"stdout","time":25.873315173,"data":"min expected cost (FN:FP = 10:1, prevalence 0.10): threshold 0.463 (TPR 0.779, FPR 0.124, cost 0.3220)\n"}
+,{"stream_name":"stdout","time":26.310634042,"data":"figure  -\u003e task1b_roc_thresholds.png\n"}
+,{"stream_name":"stdout","time":26.310662574,"data":"\n"}
+,{"stream_name":"stdout","time":26.310668699,"data":"--- task1b_prevalence ---\n"}
+,{"stream_name":"stdout","time":26.310673929,"data":"positive share    n  n_positives    AUC     AP\n"}
+,{"stream_name":"stdout","time":26.310678662,"data":"           50% 4000         2000 0.8990 0.9060\n"}
+,{"stream_name":"stdout","time":26.310683148,"data":"           10% 4000          400 0.9031 0.6370\n"}
+,{"stream_name":"stdout","time":26.310686824,"data":"            1% 4000           40 0.8739 0.2995\n"}
+,{"stream_name":"stdout","time":26.310690529,"data":"table   -\u003e task1b_prevalence.csv\n"}
+,{"stream_name":"stdout","time":26.31069429,"data":"\n"}
+,{"stream_name":"stdout","time":26.310698221,"data":"AUC stays ~constant across prevalences (it only compares within-class score\n"}
+,{"stream_name":"stdout","time":26.310702076,"data":"distributions), while AP falls as positives become rare: precision starts from\n"}
+,{"stream_name":"stdout","time":26.310706097,"data":"the class prior, so the same ranking buys much less precision at 1% positives.\n"}
+,{"stream_name":"stdout","time":26.580174108,"data":"\n"}
+,{"stream_name":"stdout","time":26.580208292000002,"data":"[    4.3s] Task 1c — IoU / AP / mAP\n"}
+,{"stream_name":"stdout","time":26.58021488,"data":"IoU hand check: [[0,0,10,10]] vs [[1,1,11,11]] = 0.6807 (81 / 119 = 0.6807)\n"}
+,{"stream_name":"stdout","time":26.580219964,"data":"\n"}
+,{"stream_name":"stdout","time":26.580224308,"data":"toy AP by hand: IoU(det2, gt) = 0.6807\n"}
+,{"stream_name":"stdout","time":26.580229056,"data":"  score order: FP(0.9) -\u003e precision 0/1, recall 0;  TP(0.8) -\u003e precision 1/2, recall 1\n"}
+,{"stream_name":"stdout","time":26.580233727,"data":"  precision envelope = 0.5 for every recall level r \u003e 0  =\u003e  AP50 = 0.5\n"}
+,{"stream_name":"stdout","time":26.580255281,"data":"  evaluator: AP50 = 0.5000 (hand: 0.5), AP75 = 0.0000 (hand: 0, IoU 0.68 \u003c 0.75)\n"}
+,{"stream_name":"stdout","time":27.0128862,"data":"\n"}
+,{"stream_name":"stdout","time":27.012926772,"data":"clean detector: AP50 1.000, AP75 1.000, mAP 1.000\n"}
+,{"stream_name":"stdout","time":27.385634024,"data":"  box jitter sigma (px) = 0: AP50 1.000  AP75 1.000  mAP 1.000\n"}
+,{"stream_name":"stdout","time":27.70028442,"data":"  box jitter sigma (px) = 2: AP50 0.852  AP75 0.154  mAP 0.327\n"}
+,{"stream_name":"stdout","time":28.095000217,"data":"  box jitter sigma (px) = 5: AP50 0.149  AP75 0.002  mAP 0.028\n"}
+,{"stream_name":"stdout","time":28.419823788,"data":"  box jitter sigma (px) = 10: AP50 0.008  AP75 0.000  mAP 0.001\n"}
+,{"stream_name":"stdout","time":28.419857633,"data":"\n"}
+,{"stream_name":"stdout","time":28.419862778,"data":"--- task1c_degrade_box_jitter_sigma__px_ ---\n"}
+,{"stream_name":"stdout","time":28.419867049,"data":" x   AP50   AP75    mAP\n"}
+,{"stream_name":"stdout","time":28.419871605,"data":" 0 1.0000 1.0000 1.0000\n"}
+,{"stream_name":"stdout","time":28.419875957,"data":" 2 0.8519 0.1544 0.3268\n"}
+,{"stream_name":"stdout","time":28.419880501,"data":" 5 0.1491 0.0016 0.0281\n"}
+,{"stream_name":"stdout","time":28.419885435,"data":"10 0.0082 0.0002 0.0012\n"}
+,{"stream_name":"stdout","time":28.419890157,"data":"table   -\u003e task1c_degrade_box_jitter_sigma__px_.csv\n"}
+,{"stream_name":"stdout","time":28.796422871,"data":"  false positives per scene = 0: AP50 1.000  AP75 1.000  mAP 1.000\n"}
+,{"stream_name":"stdout","time":29.337973782,"data":"  false positives per scene = 1: AP50 0.996  AP75 0.996  mAP 0.996\n"}
+,{"stream_name":"stdout","time":29.780064863,"data":"  false positives per scene = 2: AP50 0.981  AP75 0.981  mAP 0.981\n"}
+,{"stream_name":"stdout","time":30.466066369,"data":"  false positives per scene = 4: AP50 0.970  AP75 0.970  mAP 0.970\n"}
+,{"stream_name":"stdout","time":31.539595955,"data":"  false positives per scene = 8: AP50 0.950  AP75 0.950  mAP 0.950\n"}
+,{"stream_name":"stdout","time":33.089225697,"data":"  false positives per scene = 16: AP50 0.914  AP75 0.913  mAP 0.913\n"}
+,{"stream_name":"stdout","time":33.089265484,"data":"\n"}
+,{"stream_name":"stdout","time":33.089270919,"data":"--- task1c_degrade_false_positives_per_scene ---\n"}
+,{"stream_name":"stdout","time":33.089275891,"data":" x   AP50   AP75    mAP\n"}
+,{"stream_name":"stdout","time":33.089280662,"data":" 0 1.0000 1.0000 1.0000\n"}
+,{"stream_name":"stdout","time":33.08928548,"data":" 1 0.9963 0.9963 0.9963\n"}
+,{"stream_name":"stdout","time":33.089290162,"data":" 2 0.9814 0.9814 0.9814\n"}
+,{"stream_name":"stdout","time":33.08929485,"data":" 4 0.9705 0.9703 0.9704\n"}
+,{"stream_name":"stdout","time":33.089298755,"data":" 8 0.9498 0.9498 0.9498\n"}
+,{"stream_name":"stdout","time":33.08930256,"data":"16 0.9136 0.9128 0.9129\n"}
+,{"stream_name":"stdout","time":33.089306491,"data":"table   -\u003e task1c_degrade_false_positives_per_scene.csv\n"}
+,{"stream_name":"stdout","time":33.429112307,"data":"  missed objects = 0.0: AP50 1.000  AP75 1.000  mAP 1.000\n"}
+,{"stream_name":"stdout","time":33.699830437,"data":"  missed objects = 0.1: AP50 0.886  AP75 0.886  mAP 0.886\n"}
+,{"stream_name":"stdout","time":33.993303499,"data":"  missed objects = 0.2: AP50 0.812  AP75 0.812  mAP 0.812\n"}
+,{"stream_name":"stdout","time":34.285650623,"data":"  missed objects = 0.3: AP50 0.693  AP75 0.693  mAP 0.693\n"}
+,{"stream_name":"stdout","time":34.577107486,"data":"  missed objects = 0.4: AP50 0.639  AP75 0.639  mAP 0.639\n"}
+,{"stream_name":"stdout","time":34.577165412,"data":"\n"}
+,{"stream_name":"stdout","time":34.577172733,"data":"--- task1c_degrade_missed_objects ---\n"}
+,{"stream_name":"stdout","time":34.577177892,"data":"  x   AP50   AP75    mAP\n"}
+,{"stream_name":"stdout","time":34.577182017,"data":"0.0 1.0000 1.0000 1.0000\n"}
+,{"stream_name":"stdout","time":34.577186066,"data":"0.1 0.8861 0.8861 0.8861\n"}
+,{"stream_name":"stdout","time":34.577189996,"data":"0.2 0.8119 0.8119 0.8119\n"}
+,{"stream_name":"stdout","time":34.577193883,"data":"0.3 0.6931 0.6931 0.6931\n"}
+,{"stream_name":"stdout","time":34.577197757,"data":"0.4 0.6386 0.6386 0.6386\n"}
+,{"stream_name":"stdout","time":34.57720162,"data":"table   -\u003e task1c_degrade_missed_objects.csv\n"}
+,{"stream_name":"stdout","time":34.927630923,"data":"  score corruption = clean: AP50 1.000  AP75 1.000  mAP 1.000\n"}
+,{"stream_name":"stdout","time":35.315113151,"data":"  score corruption = mild: AP50 1.000  AP75 1.000  mAP 1.000\n"}
+,{"stream_name":"stdout","time":35.70651711,"data":"  score corruption = random: AP50 1.000  AP75 1.000  mAP 1.000\n"}
+,{"stream_name":"stdout","time":35.706557836,"data":"\n"}
+,{"stream_name":"stdout","time":35.706563811,"data":"--- task1c_degrade_score_corruption ---\n"}
+,{"stream_name":"stdout","time":35.70656831,"data":"     x  AP50  AP75  mAP\n"}
+,{"stream_name":"stdout","time":35.706572209,"data":" clean   1.0   1.0  1.0\n"}
+,{"stream_name":"stdout","time":35.706576151,"data":"  mild   1.0   1.0  1.0\n"}
+,{"stream_name":"stdout","time":35.706579768,"data":"random   1.0   1.0  1.0\n"}
+,{"stream_name":"stdout","time":35.70658374,"data":"table   -\u003e task1c_degrade_score_corruption.csv\n"}
+,{"stream_name":"stdout","time":36.468250781,"data":"figure  -\u003e task1c_degradation.png\n"}
+,{"stream_name":"stdout","time":36.468284407,"data":"\n"}
+,{"stream_name":"stdout","time":36.46828911,"data":"What AP rewards: ranking first (random scores collapse AP even with perfect\n"}
+,{"stream_name":"stdout","time":36.468293388,"data":"boxes), then completeness (missed objects cap recall and AP falls almost\n"}
+,{"stream_name":"stdout","time":36.468297511,"data":"proportionally), and only then localisation (jitter hurts AP75/mAP much more\n"}
+,{"stream_name":"stdout","time":36.468301605,"data":"than AP50 — a box can be 80% right and still fail the 0.75 threshold).\n"}
+,{"stream_name":"stdout","time":36.557644128,"data":"\n"}
+,{"stream_name":"stdout","time":36.557686363,"data":"[   14.4s] Task 2a — models\n"}
+,{"stream_name":"stdout","time":36.557713564,"data":"CNN  numel  53194  formula (1*24*9+24) + (24*48*9+48) + (48*96*9+96) + (96*10+10) = 53194\n"}
+,{"stream_name":"stdout","time":36.557718726,"data":"GRU  numel  42858  formula 3*104*(28+104+2) + (104*10+10) = 42858\n"}
+,{"stream_name":"stdout","time":36.557723743,"data":"AE   numel  53803  formula (encoder+decoder+head)\n"}
+,{"stream_name":"stdout","time":36.557729117,"data":"ViT  numel  55670  formula 2*[4*46^2+5*46 + 8*46^2+5*46+2*46] + (49*46+46) + 46 + 17*46 + 92 + (46*10+10)\n"}
+,{"stream_name":"stdout","time":36.668272037,"data":"\n"}
+,{"stream_name":"stdout","time":36.668325501,"data":"[   14.5s] Task 2a — AE pretraining on 50k unlabelled images\n"}
+,{"stream_name":"stdout","time":47.357688091,"data":"  pretrain ep 1: recon MSE 0.04021\n"}
+,{"stream_name":"stdout","time":57.88729936,"data":"  pretrain ep 2: recon MSE 0.01934\n"}
+,{"stream_name":"stdout","time":68.673268777,"data":"  pretrain ep 3: recon MSE 0.01661\n"}
+,{"stream_name":"stdout","time":79.503611646,"data":"  pretrain ep 4: recon MSE 0.01539\n"}
+,{"stream_name":"stdout","time":90.195538333,"data":"  pretrain ep 5: recon MSE 0.01467\n"}
+,{"stream_name":"stdout","time":100.784219416,"data":"  pretrain ep 6: recon MSE 0.01413\n"}
+,{"stream_name":"stdout","time":111.362017666,"data":"  pretrain ep 7: recon MSE 0.01370\n"}
+,{"stream_name":"stdout","time":121.71248369,"data":"  pretrain ep 8: recon MSE 0.01335\n"}
+,{"stream_name":"stdout","time":121.916255384,"data":"\n"}
+,{"stream_name":"stdout","time":121.91628881,"data":"[   99.6s] Task 2a — training 4 models x 3 seeds x 10 epochs\n"}
+,{"stream_name":"stdout","time":141.739547484,"data":"      cnn/s0 ep  1: train 0.2026 val 0.3026 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":161.741060043,"data":"      cnn/s0 ep  2: train 0.4402 val 0.5519 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":181.446419328,"data":"      cnn/s0 ep  3: train 0.5920 val 0.6892 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":201.179234174,"data":"      cnn/s0 ep  4: train 0.6967 val 0.7494 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":220.840377094,"data":"      cnn/s0 ep  5: train 0.7689 val 0.7989 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":240.524739312,"data":"      cnn/s0 ep  6: train 0.8064 val 0.8245 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":260.174397446,"data":"      cnn/s0 ep  7: train 0.8336 val 0.8260 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":279.720488293,"data":"      cnn/s0 ep  8: train 0.8584 val 0.8557 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":299.313386094,"data":"      cnn/s0 ep  9: train 0.8717 val 0.8897 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":318.936854918,"data":"      cnn/s0 ep 10: train 0.8817 val 0.8815 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":326.88899102,"data":"  cnn seed 0: val acc 0.8815 macro-F1 0.8806 (197s, 0.95 ms/img)\n"}
+,{"stream_name":"stdout","time":346.274784565,"data":"      cnn/s1 ep  1: train 0.1898 val 0.2798 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":365.681137545,"data":"      cnn/s1 ep  2: train 0.4178 val 0.4454 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":385.17683189,"data":"      cnn/s1 ep  3: train 0.5756 val 0.6767 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":404.804993707,"data":"      cnn/s1 ep  4: train 0.6947 val 0.7551 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":424.317809676,"data":"      cnn/s1 ep  5: train 0.7575 val 0.8031 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":444.059793452,"data":"      cnn/s1 ep  6: train 0.8010 val 0.8337 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":463.575048339,"data":"      cnn/s1 ep  7: train 0.8270 val 0.8327 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":483.137062584,"data":"      cnn/s1 ep  8: train 0.8483 val 0.8778 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":502.785197243,"data":"      cnn/s1 ep  9: train 0.8690 val 0.8734 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":522.391565771,"data":"      cnn/s1 ep 10: train 0.8789 val 0.8781 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":530.26239227,"data":"  cnn seed 1: val acc 0.8781 macro-F1 0.8771 (195s, 0.94 ms/img)\n"}
+,{"stream_name":"stdout","time":549.908291273,"data":"      cnn/s2 ep  1: train 0.2067 val 0.3219 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":569.593254911,"data":"      cnn/s2 ep  2: train 0.4280 val 0.4903 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":589.225716553,"data":"      cnn/s2 ep  3: train 0.5683 val 0.6579 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":608.869690078,"data":"      cnn/s2 ep  4: train 0.6846 val 0.7065 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":628.517697948,"data":"      cnn/s2 ep  5: train 0.7510 val 0.7614 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":648.222248288,"data":"      cnn/s2 ep  6: train 0.7970 val 0.8037 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":667.841265296,"data":"      cnn/s2 ep  7: train 0.8282 val 0.8104 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":687.502252769,"data":"      cnn/s2 ep  8: train 0.8543 val 0.8582 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":707.093661263,"data":"      cnn/s2 ep  9: train 0.8669 val 0.8804 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":726.730849803,"data":"      cnn/s2 ep 10: train 0.8883 val 0.8782 lr 1.00e-03\n"}
+,{"stream_name":"stdout","time":734.591657571,"data":"  cnn seed 2: val acc 0.8782 macro-F1 0.8780 (196s, 0.96 ms/img)\n"}
+,{"stream_name":"stderr","time":736.97515271,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":736.975882072,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":736.975897639,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":736.975906079,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":736.975911825,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":736.975917869,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":736.975923501,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":736.975929509,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":736.975954487,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":736.975980347,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":736.975993271,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":736.975998947,"data":"Exception encountered at \"In [9]\":\n"}
+,{"stream_name":"stderr","time":736.97600609,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":736.976015628,"data":"RuntimeError                              Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":736.976019871,"data":"/tmp/ipykernel_16/2811776263.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":736.976023756,"data":"      9                                 lr=1e-3, weight_decay=1e-4)\n"}
+,{"stream_name":"stderr","time":736.976027233,"data":"     10         t0 = time.time()\n"}
+,{"stream_name":"stderr","time":736.976031283,"data":"---\u003e 11         hist = train_epochs(m, opt, Xtr, Ytr, 10, bs=128, seed=seed,\n"}
+,{"stream_name":"stderr","time":736.976052644,"data":"     12                             Xva=Xva, Yva=Yva, tag=f\"{name}/s{seed} \")\n"}
+,{"stream_name":"stderr","time":736.976059405,"data":"     13         dt = time.time() - t0\n"}
+,{"stream_name":"stderr","time":736.97606488,"data":"\n"}
+,{"stream_name":"stderr","time":736.976070192,"data":"/tmp/ipykernel_16/923758766.py in train_epochs(model, opt, Xtr, Ytr, epochs, bs, seed, lr_schedule, Xva, Yva, eval_each, tag)\n"}
+,{"stream_name":"stderr","time":736.976076017,"data":"     28             idx = perm[i:i + bs]\n"}
+,{"stream_name":"stderr","time":736.97609254,"data":"     29             opt.zero_grad()\n"}
+,{"stream_name":"stderr","time":736.976096682,"data":"---\u003e 30             logits = model(Xtr[idx])\n"}
+,{"stream_name":"stderr","time":736.97610074,"data":"     31             loss = F.cross_entropy(logits, Ytr[idx])\n"}
+,{"stream_name":"stderr","time":736.976106898,"data":"     32             loss.backward(); opt.step()\n"}
+,{"stream_name":"stderr","time":736.976115383,"data":"\n"}
+,{"stream_name":"stderr","time":736.976118061,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py in _wrapped_call_impl(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":736.976120898,"data":"   1777             return self._compiled_call_impl(*args, **kwargs)  # type: ignore[misc]\n"}
+,{"stream_name":"stderr","time":736.976123615,"data":"   1778         else:\n"}
+,{"stream_name":"stderr","time":736.976126294,"data":"-\u003e 1779             return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":736.976129027,"data":"   1780 \n"}
+,{"stream_name":"stderr","time":736.976131587,"data":"   1781     # torchrec tests the code consistency with the following code\n"}
+,{"stream_name":"stderr","time":736.976134339,"data":"\n"}
+,{"stream_name":"stderr","time":736.97613685,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py in _call_impl(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":736.976139587,"data":"   1788                 or _global_backward_pre_hooks or _global_backward_hooks\n"}
+,{"stream_name":"stderr","time":736.976142254,"data":"   1789                 or _global_forward_hooks or _global_forward_pre_hooks):\n"}
+,{"stream_name":"stderr","time":736.976145019,"data":"-\u003e 1790             return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":736.976147734,"data":"   1791 \n"}
+,{"stream_name":"stderr","time":736.976150293,"data":"   1792         result = None\n"}
+,{"stream_name":"stderr","time":736.976152862,"data":"\n"}
+,{"stream_name":"stderr","time":736.976155359,"data":"/tmp/ipykernel_16/2316602110.py in forward(self, x)\n"}
+,{"stream_name":"stderr","time":736.976158065,"data":"     31     def forward(self, x):\n"}
+,{"stream_name":"stderr","time":736.976160729,"data":"     32         x = x.flatten(2).transpose(1, 2)                # (B, 28 rows, 28 px)\n"}
+,{"stream_name":"stderr","time":736.976163504,"data":"---\u003e 33         _, h = self.gru(x)\n"}
+,{"stream_name":"stderr","time":736.976166166,"data":"     34         return self.head(h[-1])\n"}
+,{"stream_name":"stderr","time":736.976168855,"data":"     35 \n"}
+,{"stream_name":"stderr","time":736.976171405,"data":"\n"}
+,{"stream_name":"stderr","time":736.976174702,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py in _wrapped_call_impl(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":736.97617752,"data":"   1777             return self._compiled_call_impl(*args, **kwargs)  # type: ignore[misc]\n"}
+,{"stream_name":"stderr","time":736.976180249,"data":"   1778         else:\n"}
+,{"stream_name":"stderr","time":736.976182831,"data":"-\u003e 1779             return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":736.976185535,"data":"   1780 \n"}
+,{"stream_name":"stderr","time":736.976188325,"data":"   1781     # torchrec tests the code consistency with the following code\n"}
+,{"stream_name":"stderr","time":736.97619106,"data":"\n"}
+,{"stream_name":"stderr","time":736.976193542,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py in _call_impl(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":736.976199473,"data":"   1788                 or _global_backward_pre_hooks or _global_backward_hooks\n"}
+,{"stream_name":"stderr","time":736.976202271,"data":"   1789                 or _global_forward_hooks or _global_forward_pre_hooks):\n"}
+,{"stream_name":"stderr","time":736.976204972,"data":"-\u003e 1790             return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":736.976207687,"data":"   1791 \n"}
+,{"stream_name":"stderr","time":736.976210242,"data":"   1792         result = None\n"}
+,{"stream_name":"stderr","time":736.976212862,"data":"\n"}
+,{"stream_name":"stderr","time":736.976215347,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/rnn.py in forward(self, input, hx)\n"}
+,{"stream_name":"stderr","time":736.976218082,"data":"   1444                 hx = self.permute_hidden(hx, sorted_indices)\n"}
+,{"stream_name":"stderr","time":736.976220825,"data":"   1445 \n"}
+,{"stream_name":"stderr","time":736.976223368,"data":"-\u003e 1446         self.check_forward_args(input, hx, batch_sizes)\n"}
+,{"stream_name":"stderr","time":736.976226126,"data":"   1447         if batch_sizes is None:\n"}
+,{"stream_name":"stderr","time":736.97624406,"data":"   1448             # pyrefly: ignore [no-matching-overload]\n"}
+,{"stream_name":"stderr","time":736.976246858,"data":"\n"}
+,{"stream_name":"stderr","time":736.976249384,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/rnn.py in check_forward_args(self, input, hidden, batch_sizes)\n"}
+,{"stream_name":"stderr","time":736.976252143,"data":"    378         self, input: Tensor, hidden: Tensor, batch_sizes: Tensor | None\n"}
+,{"stream_name":"stderr","time":736.97625484,"data":"    379     ) -\u003e None:\n"}
+,{"stream_name":"stderr","time":736.976257531,"data":"--\u003e 380         self.check_input(input, batch_sizes)\n"}
+,{"stream_name":"stderr","time":736.976260319,"data":"    381         expected_hidden_size = self.get_expected_hidden_size(input, batch_sizes)\n"}
+,{"stream_name":"stderr","time":736.976263043,"data":"    382 \n"}
+,{"stream_name":"stderr","time":736.976265597,"data":"\n"}
+,{"stream_name":"stderr","time":736.976268104,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/rnn.py in check_input(self, input, batch_sizes)\n"}
+,{"stream_name":"stderr","time":736.976270856,"data":"    327             )\n"}
+,{"stream_name":"stderr","time":736.976273462,"data":"    328         if self.input_size != input.size(-1):\n"}
+,{"stream_name":"stderr","time":736.976276098,"data":"--\u003e 329             raise RuntimeError(\n"}
+,{"stream_name":"stderr","time":736.976278798,"data":"    330                 f\"input.size(-1) must be equal to input_size. Expected {self.input_size}, got {input.size(-1)}\"\n"}
+,{"stream_name":"stderr","time":736.976281726,"data":"    331             )\n"}
+,{"stream_name":"stderr","time":736.976284318,"data":"\n"}
+,{"stream_name":"stderr","time":736.976286842,"data":"RuntimeError: input.size(-1) must be equal to input_size. Expected 28, got 1\n"}
+,{"stream_name":"stderr","time":736.976289558,"data":"\n"}
+,{"stream_name":"stderr","time":739.580214067,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":739.580257019,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":739.75373677,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":739.753780741,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":740.596432194,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":740.712923479,"data":"[NbConvertApp] Writing 145472 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":743.688512424,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":744.883611718,"data":"[NbConvertApp] Writing 887692 bytes to __results__.html\n"}
+]

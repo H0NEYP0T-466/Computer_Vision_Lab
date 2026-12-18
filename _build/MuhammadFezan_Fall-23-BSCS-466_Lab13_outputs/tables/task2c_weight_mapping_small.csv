@@ -1,0 +1,41 @@
+torchvision,mine,slice
+class_token,cls_token,full
+conv_proj.weight,patch_embed.proj.weight,full
+conv_proj.bias,patch_embed.proj.bias,full
+encoder.pos_embedding,pos_embed,full
+encoder.layers.encoder_layer_0.ln_1.weight,blocks.0.ln1.weight,full
+encoder.layers.encoder_layer_0.ln_1.bias,blocks.0.ln1.bias,full
+encoder.layers.encoder_layer_0.self_attention.in_proj_weight,blocks.0.attn.Wq.weight,rows 0:64
+encoder.layers.encoder_layer_0.self_attention.in_proj_weight,blocks.0.attn.Wk.weight,rows 64:128
+encoder.layers.encoder_layer_0.self_attention.in_proj_weight,blocks.0.attn.Wv.weight,rows 128:192
+encoder.layers.encoder_layer_0.self_attention.in_proj_bias,blocks.0.attn.Wq.bias,rows 0:64
+encoder.layers.encoder_layer_0.self_attention.in_proj_bias,blocks.0.attn.Wk.bias,rows 64:128
+encoder.layers.encoder_layer_0.self_attention.in_proj_bias,blocks.0.attn.Wv.bias,rows 128:192
+encoder.layers.encoder_layer_0.self_attention.out_proj.weight,blocks.0.attn.Wo.weight,full
+encoder.layers.encoder_layer_0.self_attention.out_proj.bias,blocks.0.attn.Wo.bias,full
+encoder.layers.encoder_layer_0.ln_2.weight,blocks.0.ln2.weight,full
+encoder.layers.encoder_layer_0.ln_2.bias,blocks.0.ln2.bias,full
+encoder.layers.encoder_layer_0.mlp.0.weight,blocks.0.mlp.0.weight,full
+encoder.layers.encoder_layer_0.mlp.0.bias,blocks.0.mlp.0.bias,full
+encoder.layers.encoder_layer_0.mlp.3.weight,blocks.0.mlp.2.weight,full
+encoder.layers.encoder_layer_0.mlp.3.bias,blocks.0.mlp.2.bias,full
+encoder.layers.encoder_layer_1.ln_1.weight,blocks.1.ln1.weight,full
+encoder.layers.encoder_layer_1.ln_1.bias,blocks.1.ln1.bias,full
+encoder.layers.encoder_layer_1.self_attention.in_proj_weight,blocks.1.attn.Wq.weight,rows 0:64
+encoder.layers.encoder_layer_1.self_attention.in_proj_weight,blocks.1.attn.Wk.weight,rows 64:128
+encoder.layers.encoder_layer_1.self_attention.in_proj_weight,blocks.1.attn.Wv.weight,rows 128:192
+encoder.layers.encoder_layer_1.self_attention.in_proj_bias,blocks.1.attn.Wq.bias,rows 0:64
+encoder.layers.encoder_layer_1.self_attention.in_proj_bias,blocks.1.attn.Wk.bias,rows 64:128
+encoder.layers.encoder_layer_1.self_attention.in_proj_bias,blocks.1.attn.Wv.bias,rows 128:192
+encoder.layers.encoder_layer_1.self_attention.out_proj.weight,blocks.1.attn.Wo.weight,full
+encoder.layers.encoder_layer_1.self_attention.out_proj.bias,blocks.1.attn.Wo.bias,full
+encoder.layers.encoder_layer_1.ln_2.weight,blocks.1.ln2.weight,full
+encoder.layers.encoder_layer_1.ln_2.bias,blocks.1.ln2.bias,full
+encoder.layers.encoder_layer_1.mlp.0.weight,blocks.1.mlp.0.weight,full
+encoder.layers.encoder_layer_1.mlp.0.bias,blocks.1.mlp.0.bias,full
+encoder.layers.encoder_layer_1.mlp.3.weight,blocks.1.mlp.2.weight,full
+encoder.layers.encoder_layer_1.mlp.3.bias,blocks.1.mlp.2.bias,full
+encoder.ln.weight,ln_f.weight,full
+encoder.ln.bias,ln_f.bias,full
+heads.head.weight,head.weight,full
+heads.head.bias,head.bias,full

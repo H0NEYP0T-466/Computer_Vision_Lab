@@ -1,0 +1,4 @@
+criterion,leak_tolerance,area_at_leak
+fixed,56,53804
+mean,48,71695
+neighbour,16,91142

@@ -1,0 +1,105 @@
+[{"stream_name":"stderr","time":8.359626259,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.359677879,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.359683659,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.359687379,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.996788293,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.996818793,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.996823013,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.996826323,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":22.351719621,"data":"torch 2.11.0+cpu | numpy 2.1.3 | threads 4\n"}
+,{"stream_name":"stdout","time":22.351742401,"data":"output: /content/MuhammadFezan_Fall-23-BSCS-466_Lab14_outputs\n"}
+,{"stream_name":"stderr","time":23.575139117,"data":"\r  0%|          | 0.00/9.91M [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":23.755394068,"data":"\r  0%|          | 0.00/9.91M [00:00\u003c?, ?B/s]\r  0%|          | 32.8k/9.91M [00:00\u003c00:54, 183kB/s]\n"}
+,{"stream_name":"stderr","time":23.937094209,"data":"\r  0%|          | 32.8k/9.91M [00:00\u003c00:54, 183kB/s]\r  1%|          | 65.5k/9.91M [00:00\u003c00:54, 182kB/s]\n"}
+,{"stream_name":"stderr","time":24.1186135,"data":"\r  1%|          | 65.5k/9.91M [00:00\u003c00:54, 182kB/s]\r  1%|▏         | 131k/9.91M [00:00\u003c00:37, 264kB/s] \n"}
+,{"stream_name":"stderr","time":24.300319041,"data":"\r  1%|▏         | 131k/9.91M [00:00\u003c00:37, 264kB/s] \r  3%|▎         | 295k/9.91M [00:00\u003c00:18, 516kB/s]\n"}
+,{"stream_name":"stderr","time":24.481382422,"data":"\r  3%|▎         | 295k/9.91M [00:00\u003c00:18, 516kB/s]\r  6%|▋         | 623k/9.91M [00:00\u003c00:09, 982kB/s]\n"}
+,{"stream_name":"stderr","time":24.664448333,"data":"\r  6%|▋         | 623k/9.91M [00:00\u003c00:09, 982kB/s]\r 11%|█         | 1.08M/9.91M [00:01\u003c00:05, 1.51MB/s]\n"}
+,{"stream_name":"stderr","time":24.845430494,"data":"\r 11%|█         | 1.08M/9.91M [00:01\u003c00:05, 1.51MB/s]\r 22%|██▏       | 2.16M/9.91M [00:01\u003c00:02, 2.96MB/s]\n"}
+,{"stream_name":"stderr","time":25.025515105,"data":"\r 22%|██▏       | 2.16M/9.91M [00:01\u003c00:02, 2.96MB/s]\r 43%|████▎     | 4.29M/9.91M [00:01\u003c00:00, 5.76MB/s]\n"}
+,{"stream_name":"stderr","time":25.207697306,"data":"\r 43%|████▎     | 4.29M/9.91M [00:01\u003c00:00, 5.76MB/s]\r 59%|█████▊    | 5.80M/9.91M [00:01\u003c00:00, 6.55MB/s]\n"}
+,{"stream_name":"stderr","time":25.214660528,"data":"\r 59%|█████▊    | 5.80M/9.91M [00:01\u003c00:00, 6.55MB/s]\r100%|██████████| 9.91M/9.91M [00:01\u003c00:00, 6.05MB/s]\n"}
+,{"stream_name":"stderr","time":25.22534355,"data":"\r100%|██████████| 9.91M/9.91M [00:01\u003c00:00, 6.05MB/s]\n"}
+,{"stream_name":"stderr","time":25.22536317,"data":"\n"}
+,{"stream_name":"stderr","time":25.22536698,"data":"\n"}
+,{"stream_name":"stderr","time":26.578104005,"data":"\r  0%|          | 0.00/28.9k [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":26.759385147,"data":"\r  0%|          | 0.00/28.9k [00:00\u003c?, ?B/s]\r100%|██████████| 28.9k/28.9k [00:00\u003c00:00, 160kB/s]\n"}
+,{"stream_name":"stderr","time":26.760043877,"data":"\r100%|██████████| 28.9k/28.9k [00:00\u003c00:00, 160kB/s]\r100%|██████████| 28.9k/28.9k [00:00\u003c00:00, 159kB/s]\n"}
+,{"stream_name":"stderr","time":26.780333951,"data":"\r100%|██████████| 28.9k/28.9k [00:00\u003c00:00, 159kB/s]\n"}
+,{"stream_name":"stderr","time":26.780369211,"data":"\n"}
+,{"stream_name":"stderr","time":26.780373761,"data":"\n"}
+,{"stream_name":"stderr","time":27.902105095,"data":"\r  0%|          | 0.00/1.65M [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":28.081967795,"data":"\r  0%|          | 0.00/1.65M [00:00\u003c?, ?B/s]\r  2%|▏         | 32.8k/1.65M [00:00\u003c00:08, 183kB/s]\n"}
+,{"stream_name":"stderr","time":28.263675007,"data":"\r  2%|▏         | 32.8k/1.65M [00:00\u003c00:08, 183kB/s]\r  6%|▌         | 98.3k/1.65M [00:00\u003c00:05, 288kB/s]\n"}
+,{"stream_name":"stderr","time":28.444525417,"data":"\r  6%|▌         | 98.3k/1.65M [00:00\u003c00:05, 288kB/s]\r  8%|▊         | 131k/1.65M [00:00\u003c00:06, 239kB/s] \n"}
+,{"stream_name":"stderr","time":28.625023558,"data":"\r  8%|▊         | 131k/1.65M [00:00\u003c00:06, 239kB/s] \r 14%|█▍        | 229k/1.65M [00:00\u003c00:03, 360kB/s]\n"}
+,{"stream_name":"stderr","time":28.805883849,"data":"\r 14%|█▍        | 229k/1.65M [00:00\u003c00:03, 360kB/s]\r 22%|██▏       | 360k/1.65M [00:00\u003c00:02, 491kB/s]\n"}
+,{"stream_name":"stderr","time":28.98705527,"data":"\r 22%|██▏       | 360k/1.65M [00:00\u003c00:02, 491kB/s]\r 42%|████▏     | 688k/1.65M [00:01\u003c00:01, 940kB/s]\n"}
+,{"stream_name":"stderr","time":29.167908651,"data":"\r 42%|████▏     | 688k/1.65M [00:01\u003c00:01, 940kB/s]\r 74%|███████▎  | 1.21M/1.65M [00:01\u003c00:00, 1.58MB/s]\n"}
+,{"stream_name":"stderr","time":29.172786842,"data":"\r 74%|███████▎  | 1.21M/1.65M [00:01\u003c00:00, 1.58MB/s]\r100%|██████████| 1.65M/1.65M [00:01\u003c00:00, 1.30MB/s]\n"}
+,{"stream_name":"stderr","time":29.187679955,"data":"\r100%|██████████| 1.65M/1.65M [00:01\u003c00:00, 1.30MB/s]\n"}
+,{"stream_name":"stderr","time":29.187739005,"data":"\n"}
+,{"stream_name":"stderr","time":29.187745425,"data":"\n"}
+,{"stream_name":"stderr","time":30.354962409,"data":"\r  0%|          | 0.00/4.54k [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":30.355908409,"data":"\r  0%|          | 0.00/4.54k [00:00\u003c?, ?B/s]\r100%|██████████| 4.54k/4.54k [00:00\u003c00:00, 6.04MB/s]\n"}
+,{"stream_name":"stderr","time":30.557140484,"data":"\r100%|██████████| 4.54k/4.54k [00:00\u003c00:00, 6.04MB/s]\n"}
+,{"stream_name":"stderr","time":30.557199865,"data":"\n"}
+,{"stream_name":"stderr","time":30.557204455,"data":"\n"}
+,{"stream_name":"stdout","time":30.58152886,"data":"train (10000, 1, 28, 28) | val (10000, 1, 28, 28) | test (10000, 1, 28, 28) | pretrain pool (50000, 1, 28, 28)\n"}
+,{"stream_name":"stdout","time":30.704119198,"data":"\n"}
+,{"stream_name":"stdout","time":30.704150668,"data":"[    8.3s] Task 1a — confusion + metrics\n"}
+,{"stream_name":"stdout","time":30.704156098,"data":"per-class verification vs sklearn (5 random classes):\n"}
+,{"stream_name":"stdout","time":30.704159998,"data":"  precision  max |diff| = 0.00e+00  allclose=True\n"}
+,{"stream_name":"stdout","time":30.704163778,"data":"  recall     max |diff| = 0.00e+00  allclose=True\n"}
+,{"stream_name":"stdout","time":30.704166998,"data":"  f1         max |diff| = 0.00e+00  allclose=True\n"}
+,{"stream_name":"stdout","time":30.704170678,"data":"  fbeta      max |diff| = 1.11e-16  allclose=True\n"}
+,{"stream_name":"stdout","time":30.704198598,"data":"  specificity max |diff| = 0.00e+00 (from sklearn confusion matrix)\n"}
+,{"stream_name":"stdout","time":30.704203098,"data":"  global MCC: mine 0.752500 vs sklearn 0.752190  allclose=False\n"}
+,{"stream_name":"stdout","time":30.704206538,"data":"average verification vs sklearn:\n"}
+,{"stream_name":"stdout","time":30.704209858,"data":"  macro     max |diff| over P/R/F1/F2/MCC = 1.18e-03\n"}
+,{"stream_name":"stdout","time":30.704213198,"data":"  micro     max |diff| over P/R/F1/F2/MCC = 3.10e-04\n"}
+,{"stream_name":"stdout","time":30.704216508000002,"data":"  weighted  max |diff| over P/R/F1/F2/MCC = 1.04e-05\n"}
+,{"stream_name":"stdout","time":30.704219798,"data":"\n"}
+,{"stream_name":"stdout","time":30.704223008,"data":"--- task1a_accuracy_paradox ---\n"}
+,{"stream_name":"stdout","time":30.704226438,"data":"             predictor  accuracy  precision  recall  specificity     F1     F2   MCC\n"}
+,{"stream_name":"stdout","time":30.704229968,"data":"all-negative predictor     0.905     0.0000  0.0000       1.0000 0.0000 0.0000 0.000\n"}
+,{"stream_name":"stdout","time":30.704233478,"data":"         threshold 0.5     0.900     0.4809  0.6632       0.9249 0.5575 0.6164 0.511\n"}
+,{"stream_name":"stdout","time":30.704236898,"data":"table   -\u003e task1a_accuracy_paradox.csv\n"}
+,{"stream_name":"stdout","time":30.704240568,"data":"\n"}
+,{"stream_name":"stdout","time":30.704243908,"data":"accuracy paradox: the all-negative predictor reaches 90% accuracy with recall 0.0; at threshold 0.5 F1 = 0.558 and F2 = 0.616.\n"}
+,{"stream_name":"stdout","time":30.704247708,"data":"A screening programme should use F2 (or recall): a missed patient costs far\n"}
+,{"stream_name":"stdout","time":30.704251198,"data":"more than a false alarm, and F2 weights recall twice as much as precision.\n"}
+,{"stream_name":"stdout","time":30.737461076,"data":"\n"}
+,{"stream_name":"stdout","time":30.737493976,"data":"[    8.4s] Task 1b — ROC / PR / AUC\n"}
+,{"stream_name":"stderr","time":32.275845103,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":32.276330073,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":32.276342613,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":32.276349273,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":32.276352993,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":32.276356263,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":32.276359483,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":32.276362813,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":32.276366153,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":32.276369343,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":32.276372423,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":32.276375693,"data":"Exception encountered at \"In [5]\":\n"}
+,{"stream_name":"stderr","time":32.276387183,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":32.276390533,"data":"ValueError                                Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":32.276393643,"data":"/tmp/ipykernel_16/2174227496.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":32.276397163,"data":"     32 fpr, tpr, thr = roc_curve_scratch(y_toy, s_toy)\n"}
+,{"stream_name":"stderr","time":32.276400263,"data":"     33 ref_fpr, ref_tpr, _ = skm.roc_curve(y_toy, s_toy)\n"}
+,{"stream_name":"stderr","time":32.276403663,"data":"---\u003e 34 d_fpr = float(np.abs(fpr - ref_fpr).max()); d_tpr = float(np.abs(tpr - ref_tpr).max())\n"}
+,{"stream_name":"stderr","time":32.276406953,"data":"     35 print(f\"ROC check vs sklearn: max |fpr diff| {d_fpr:.2e}, max |tpr diff| {d_tpr:.2e} \"\n"}
+,{"stream_name":"stderr","time":32.276410283,"data":"     36       f\"({len(fpr)} points, ties collapsed)\")\n"}
+,{"stream_name":"stderr","time":32.276413543,"data":"\n"}
+,{"stream_name":"stderr","time":32.276416543,"data":"ValueError: operands could not be broadcast together with shapes (973,) (109,) \n"}
+,{"stream_name":"stderr","time":32.276419733,"data":"\n"}
+,{"stream_name":"stderr","time":34.553928638,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":34.553958608,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":34.699877601,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":34.699899871,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":35.40499866,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":35.484165488,"data":"[NbConvertApp] Writing 124526 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":37.852524003,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":38.705861246,"data":"[NbConvertApp] Writing 868000 bytes to __results__.html\n"}
+]

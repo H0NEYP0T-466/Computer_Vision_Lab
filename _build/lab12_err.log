@@ -1,0 +1,221 @@
+[{"stream_name":"stderr","time":6.8280043710000005,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.828057508,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.828063278,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.828066787,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.385466042,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.385494475,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.385499063,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.3855033070000005,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":21.885891699,"data":"torch 2.11.0+cu130 | torchvision 0.26.0+cu130 | device cuda\n"}
+,{"stream_name":"stdout","time":21.8859212,"data":"outputs: /kaggle/working/MuhammadFezan_Fall-23-BSCS-466_Lab12_outputs\n"}
+,{"stream_name":"stdout","time":22.0861845,"data":"downloading https://www.cis.upenn.edu/~jshi/ped_html/PennFudanPed.zip\n"}
+,{"stream_name":"stdout","time":24.161882038,"data":"images: 170 | masks: 170 | source: Penn-Fudan (real)\n"}
+,{"stream_name":"stdout","time":24.161916292,"data":"split: 120 train / 25 val / 25 test\n"}
+,{"stream_name":"stdout","time":27.587703293,"data":"semantic tensors: (120, 256, 256, 3) (120, 256, 256) (25, 256, 256, 3) (25, 256, 256, 3)\n"}
+,{"stream_name":"stdout","time":27.789536628,"data":"nearest  unique labels: [0 1 2] -\u003e all valid integers\n"}
+,{"stream_name":"stdout","time":27.789570186,"data":"bilinear unique labels : [0, 1, 2] -\u003e 3 values, 0 NON-INTEGER (invalid labels)\n"}
+,{"stream_name":"stdout","time":28.490605189,"data":"figure  -\u003e task1a_bilinear_counterexample.png\n"}
+,{"stream_name":"stdout","time":30.318294918,"data":"\n"}
+,{"stream_name":"stdout","time":30.318324569,"data":"--- task1a_foreground_fraction ---\n"}
+,{"stream_name":"stdout","time":30.318334425,"data":"  mean  median    min    max  n_images\n"}
+,{"stream_name":"stdout","time":30.318336937,"data":"0.1728  0.1562 0.0485 0.4242       170\n"}
+,{"stream_name":"stdout","time":30.318339616,"data":"table   -\u003e task1a_foreground_fraction.csv\n"}
+,{"stream_name":"stdout","time":30.358330975,"data":"figure  -\u003e task1a_fg_fraction.png\n"}
+,{"stream_name":"stdout","time":30.358367729,"data":"\n"}
+,{"stream_name":"stdout","time":30.358373167,"data":"--- task1a_background_predictor ---\n"}
+,{"stream_name":"stdout","time":30.358377403,"data":"     predictor  pixel_accuracy  foreground_IoU                              note\n"}
+,{"stream_name":"stdout","time":30.358381867,"data":"all-background          0.8376             0.0 TP=0, FP=0, FN=fg pixels -\u003e IoU=0\n"}
+,{"stream_name":"stdout","time":30.358385439,"data":"table   -\u003e task1a_background_predictor.csv\n"}
+,{"stream_name":"stdout","time":30.358388889,"data":"background-only predictor: pixel accuracy 0.8376 but IoU 0.0\n"}
+,{"stream_name":"stdout","time":30.487024779,"data":"empty-class demo: IoU per class [0.6   0.143   nan] -\u003e class 0 is NaN (absent on both sides), excluded from macro averages\n"}
+,{"stream_name":"stdout","time":30.487046467,"data":"sklearn jaccard per class (empty class -\u003e 0 + warning): [0.6   0.143 0.   ]\n"}
+,{"stream_name":"stdout","time":30.487066886,"data":"sklearn verification (C=4): max |IoU - jaccard_score| 0.00e+00, |Dice - f1_score| 0.00e+00\n"}
+,{"stream_name":"stdout","time":30.487084005,"data":"Dice = 2*IoU/(1+IoU): max abs deviation over 200 random pairs 1.11e-16\n"}
+,{"stream_name":"stdout","time":30.487088501,"data":"constructed example: big-image IoU 0.875, small-image IoU 0.250 -\u003e dataset-level 0.861 vs mean per-image 0.312\n"}
+,{"stream_name":"stdout","time":30.48709233,"data":"real val set, eroded-GT predictor: dataset-level IoU 0.6545 vs mean per-image IoU 0.6412\n"}
+,{"stream_name":"stdout","time":30.487096207,"data":"\n"}
+,{"stream_name":"stdout","time":30.487099795,"data":"--- task1b_micro_vs_perimage ---\n"}
+,{"stream_name":"stdout","time":30.487104029,"data":"                         case  dataset_IoU  mean_per_image_IoU\n"}
+,{"stream_name":"stdout","time":30.487107603,"data":" constructed (1 big + 9 tiny)       0.8612              0.3125\n"}
+,{"stream_name":"stdout","time":30.48711088,"data":"real val, eroded-GT predictor       0.6545              0.6412\n"}
+,{"stream_name":"stdout","time":30.487114312,"data":"table   -\u003e task1b_micro_vs_perimage.csv\n"}
+,{"stream_name":"stdout","time":30.48711769,"data":"\n"}
+,{"stream_name":"stdout","time":30.487120762,"data":"--- task1b_averaging_summary ---\n"}
+,{"stream_name":"stdout","time":30.487124055,"data":"        metric  value\n"}
+,{"stream_name":"stdout","time":30.487128769999998,"data":"     micro_IoU 0.6545\n"}
+,{"stream_name":"stdout","time":30.487140128,"data":"    micro_Dice 0.7912\n"}
+,{"stream_name":"stdout","time":30.487142506,"data":"     micro_acc 0.9311\n"}
+,{"stream_name":"stdout","time":30.487144582,"data":"     macro_IoU 0.7876\n"}
+,{"stream_name":"stdout","time":30.487146674999998,"data":"    macro_Dice 0.8749\n"}
+,{"stream_name":"stdout","time":30.487148775,"data":" per_image_IoU 0.6412\n"}
+,{"stream_name":"stdout","time":30.487150939,"data":"per_image_Dice 0.7784\n"}
+,{"stream_name":"stdout","time":30.487153108,"data":" per_image_acc 0.9311\n"}
+,{"stream_name":"stdout","time":30.487155257,"data":"table   -\u003e task1b_averaging_summary.csv\n"}
+,{"stream_name":"stdout","time":30.982151905,"data":"soft Dice (0/1 predictions) vs hard Dice: max diff over 100 pairs 1.15e-01\n"}
+,{"stream_name":"stdout","time":30.982189174,"data":"fg   1%: BCE grad norm 1.953e-03 (flat), Dice grad norm 3.796e-04, Dice fg:bg per-pixel ratio 102:1\n"}
+,{"stream_name":"stdout","time":30.982194393,"data":"fg  10%: BCE grad norm 1.953e-03 (flat), Dice grad norm 9.750e-04, Dice fg:bg per-pixel ratio 11:1\n"}
+,{"stream_name":"stdout","time":30.982199144,"data":"fg  50%: BCE grad norm 1.953e-03 (flat), Dice grad norm 1.091e-03, Dice fg:bg per-pixel ratio 3:1\n"}
+,{"stream_name":"stdout","time":30.982203418,"data":"\n"}
+,{"stream_name":"stdout","time":30.982206967,"data":"--- task1c_gradient_norms ---\n"}
+,{"stream_name":"stdout","time":30.982227692,"data":" foreground_fraction  fg_pixels  BCE_grad_norm  Dice_grad_norm  Dice_grad_fg_pixel  Dice_grad_bg_pixel  BCE_grad_per_pixel\n"}
+,{"stream_name":"stdout","time":30.982231927,"data":"                0.01        650       0.001953        0.000380           -0.000059        5.829000e-07            0.000008\n"}
+,{"stream_name":"stdout","time":30.982236306,"data":"                0.10       6480       0.001953        0.000975           -0.000047        4.207119e-06            0.000008\n"}
+,{"stream_name":"stdout","time":30.982240205,"data":"                0.50      32942       0.001953        0.001091           -0.000023        7.629340e-06            0.000008\n"}
+,{"stream_name":"stdout","time":30.982244836,"data":"table   -\u003e task1c_gradient_norms.csv\n"}
+,{"stream_name":"stdout","time":31.64390767,"data":"figure  -\u003e task1c_grad_norms.png\n"}
+,{"stream_name":"stdout","time":31.643940242,"data":"empty target, p~2e-9: eps=1 -\u003e loss 1.35e-04 (grad norm 5.27e-07); eps=1e-7 -\u003e loss 0.9993 (grad norm 2.89e-06)\n"}
+,{"stream_name":"stdout","time":31.643947239,"data":"\n"}
+,{"stream_name":"stdout","time":31.643951865,"data":"--- task1c_eps_choice ---\n"}
+,{"stream_name":"stdout","time":31.643956457,"data":"         eps  loss_empty_empty  grad_norm\n"}
+,{"stream_name":"stdout","time":31.643960747,"data":"1.000000e-07           0.99926   0.000003\n"}
+,{"stream_name":"stdout","time":31.643965712,"data":"table   -\u003e task1c_eps_choice.csv\n"}
+,{"stream_name":"stdout","time":35.726812439,"data":"\n"}
+,{"stream_name":"stdout","time":35.726845857,"data":"--- task2a_shapes ---\n"}
+,{"stream_name":"stdout","time":35.726850731,"data":"  input  output  size_preserved\n"}
+,{"stream_name":"stdout","time":35.726854674,"data":"256x256 256x256            True\n"}
+,{"stream_name":"stdout","time":35.7268584,"data":"250x250 250x250            True\n"}
+,{"stream_name":"stdout","time":35.726862489,"data":"250x251 250x251            True\n"}
+,{"stream_name":"stdout","time":35.726866488,"data":"table   -\u003e task2a_shapes.csv\n"}
+,{"stream_name":"stdout","time":35.72687021,"data":"hand formula 482,737 vs sum(p.numel()) 482,737 -\u003e match: True\n"}
+,{"stream_name":"stdout","time":35.726873723,"data":"\n"}
+,{"stream_name":"stdout","time":35.726876753,"data":"--- task2a_params ---\n"}
+,{"stream_name":"stdout","time":35.726880347,"data":"                 variant  params  base  M_params under_2M_budget\n"}
+,{"stream_name":"stdout","time":35.726884095,"data":"full (transpose + skips)  482737   NaN       NaN             NaN\n"}
+,{"stream_name":"stdout","time":35.726888332,"data":"     no skip connections  434353   NaN       NaN             NaN\n"}
+,{"stream_name":"stdout","time":35.726891417,"data":"    bilinear up-sampling  536385   NaN       NaN             NaN\n"}
+,{"stream_name":"stdout","time":35.726894718,"data":"                     NaN  482737  16.0     0.483            True\n"}
+,{"stream_name":"stdout","time":35.726897945,"data":"                     NaN 1084681  24.0     1.085            True\n"}
+,{"stream_name":"stdout","time":35.726901055,"data":"                     NaN 1927009  32.0     1.927            True\n"}
+,{"stream_name":"stdout","time":35.726912408,"data":"table   -\u003e task2a_params.csv\n"}
+,{"stream_name":"stdout","time":35.726915932,"data":"receptive field of the bottleneck (base=16, depth=3): 68 px\n"}
+,{"stream_name":"stdout","time":38.366827321,"data":"[full] epoch  1  loss 1.3223  val IoU 0.0000  val Dice 0.0000  (2.4s)\n"}
+,{"stream_name":"stdout","time":40.087083201,"data":"[full] epoch  2  loss 1.1750  val IoU 0.1968  val Dice 0.3289  (1.7s)\n"}
+,{"stream_name":"stdout","time":41.811601314,"data":"[full] epoch  3  loss 1.0838  val IoU 0.4354  val Dice 0.6067  (1.7s)\n"}
+,{"stream_name":"stdout","time":43.546884323,"data":"[full] epoch  4  loss 1.0064  val IoU 0.4750  val Dice 0.6440  (1.7s)\n"}
+,{"stream_name":"stdout","time":45.281178529,"data":"[full] epoch  5  loss 0.9398  val IoU 0.5421  val Dice 0.7031  (1.7s)\n"}
+,{"stream_name":"stdout","time":47.022979174,"data":"[full] epoch  6  loss 0.8821  val IoU 0.5197  val Dice 0.6839  (1.7s)\n"}
+,{"stream_name":"stdout","time":48.768842777,"data":"[full] epoch  7  loss 0.8130  val IoU 0.4464  val Dice 0.6173  (1.7s)\n"}
+,{"stream_name":"stdout","time":50.521611018,"data":"[full] epoch  8  loss 0.7907  val IoU 0.4555  val Dice 0.6259  (1.8s)\n"}
+,{"stream_name":"stdout","time":52.276673097,"data":"[full] epoch  9  loss 0.7436  val IoU 0.4566  val Dice 0.6270  (1.8s)\n"}
+,{"stream_name":"stdout","time":54.037032403,"data":"[full] epoch 10  loss 0.7031  val IoU 0.5974  val Dice 0.7480  (1.8s)\n"}
+,{"stream_name":"stdout","time":55.807616203,"data":"[full] epoch 11  loss 0.6592  val IoU 0.5567  val Dice 0.7152  (1.8s)\n"}
+,{"stream_name":"stdout","time":57.576498829,"data":"[full] epoch 12  loss 0.6194  val IoU 0.6158  val Dice 0.7622  (1.8s)\n"}
+,{"stream_name":"stdout","time":59.357799934,"data":"[full] epoch 13  loss 0.5749  val IoU 0.5536  val Dice 0.7127  (1.8s)\n"}
+,{"stream_name":"stdout","time":61.140927057,"data":"[full] epoch 14  loss 0.5507  val IoU 0.6400  val Dice 0.7805  (1.8s)\n"}
+,{"stream_name":"stdout","time":62.947894453,"data":"[full] epoch 15  loss 0.5304  val IoU 0.6408  val Dice 0.7811  (1.8s)\n"}
+,{"stream_name":"stdout","time":62.947934077,"data":"\n"}
+,{"stream_name":"stdout","time":62.947937947,"data":"--- task2b_training_log ---\n"}
+,{"stream_name":"stdout","time":62.947940408,"data":" epoch  train_loss  val_IoU  val_Dice  s_per_epoch\n"}
+,{"stream_name":"stdout","time":62.947942728,"data":"     1      1.3223   0.0000    0.0000       2.3954\n"}
+,{"stream_name":"stdout","time":62.947944956,"data":"     2      1.1750   0.1968    0.3289       1.7163\n"}
+,{"stream_name":"stdout","time":62.947947988,"data":"     3      1.0838   0.4354    0.6067       1.7211\n"}
+,{"stream_name":"stdout","time":62.947964633,"data":"     4      1.0064   0.4750    0.6440       1.7314\n"}
+,{"stream_name":"stdout","time":62.947968503,"data":"     5      0.9398   0.5421    0.7031       1.7305\n"}
+,{"stream_name":"stdout","time":62.947972335,"data":"     6      0.8821   0.5197    0.6839       1.7380\n"}
+,{"stream_name":"stdout","time":62.947976136,"data":"     7      0.8130   0.4464    0.6173       1.7454\n"}
+,{"stream_name":"stdout","time":62.947980237,"data":"     8      0.7907   0.4555    0.6259       1.7527\n"}
+,{"stream_name":"stdout","time":62.947983987,"data":"     9      0.7436   0.4566    0.6270       1.7553\n"}
+,{"stream_name":"stdout","time":62.947987576,"data":"    10      0.7031   0.5974    0.7480       1.7607\n"}
+,{"stream_name":"stdout","time":62.947990834,"data":"    11      0.6592   0.5567    0.7152       1.7663\n"}
+,{"stream_name":"stdout","time":62.947994146,"data":"    12      0.6194   0.6158    0.7622       1.7686\n"}
+,{"stream_name":"stdout","time":62.94799739,"data":"    13      0.5749   0.5536    0.7127       1.7778\n"}
+,{"stream_name":"stdout","time":62.948000578,"data":"    14      0.5507   0.6400    0.7805       1.7833\n"}
+,{"stream_name":"stdout","time":62.948003616,"data":"    15      0.5304   0.6408    0.7811       1.7877\n"}
+,{"stream_name":"stdout","time":62.948006943,"data":"table   -\u003e task2b_training_log.csv\n"}
+,{"stream_name":"stdout","time":63.361831301,"data":"figure  -\u003e task2b_training_curves.png\n"}
+,{"stream_name":"stdout","time":63.394332264,"data":"\n"}
+,{"stream_name":"stdout","time":63.394374404,"data":"--- task2b_threshold_sweep ---\n"}
+,{"stream_name":"stdout","time":63.39438012,"data":" threshold  val_IoU  val_Dice\n"}
+,{"stream_name":"stdout","time":63.394383886,"data":"      0.05   0.4336    0.6049\n"}
+,{"stream_name":"stdout","time":63.394387331,"data":"      0.10   0.6320    0.7745\n"}
+,{"stream_name":"stdout","time":63.394390652,"data":"      0.15   0.6501    0.7880\n"}
+,{"stream_name":"stdout","time":63.394393804,"data":"      0.20   0.6558    0.7921\n"}
+,{"stream_name":"stdout","time":63.394396889,"data":"      0.25   0.6577    0.7935\n"}
+,{"stream_name":"stdout","time":63.394400234,"data":"      0.30   0.6577    0.7935\n"}
+,{"stream_name":"stdout","time":63.394418359,"data":"      0.35   0.6561    0.7923\n"}
+,{"stream_name":"stdout","time":63.394422063,"data":"      0.40   0.6533    0.7903\n"}
+,{"stream_name":"stdout","time":63.394425351,"data":"      0.45   0.6482    0.7865\n"}
+,{"stream_name":"stdout","time":63.394428503,"data":"      0.50   0.6408    0.7811\n"}
+,{"stream_name":"stdout","time":63.394431722,"data":"      0.55   0.6312    0.7739\n"}
+,{"stream_name":"stdout","time":63.394434935,"data":"      0.60   0.6208    0.7661\n"}
+,{"stream_name":"stdout","time":63.394438291,"data":"      0.65   0.6072    0.7556\n"}
+,{"stream_name":"stdout","time":63.394441972,"data":"      0.70   0.5907    0.7427\n"}
+,{"stream_name":"stdout","time":63.394445551,"data":"      0.75   0.5701    0.7262\n"}
+,{"stream_name":"stdout","time":63.394449006,"data":"      0.80   0.5412    0.7023\n"}
+,{"stream_name":"stdout","time":63.394452109,"data":"      0.85   0.4985    0.6653\n"}
+,{"stream_name":"stdout","time":63.394455489,"data":"      0.90   0.4313    0.6027\n"}
+,{"stream_name":"stdout","time":63.394458707,"data":"      0.95   0.2873    0.4464\n"}
+,{"stream_name":"stdout","time":63.394461929,"data":"table   -\u003e task2b_threshold_sweep.csv\n"}
+,{"stream_name":"stdout","time":63.394466094,"data":"best validation threshold: 0.3 (val Dice 0.7935)\n"}
+,{"stream_name":"stdout","time":65.22238046,"data":"[no] epoch  1  loss 1.3289  val IoU 0.0000  val Dice 0.0000  (1.6s)\n"}
+,{"stream_name":"stdout","time":66.816997465,"data":"[no] epoch  2  loss 1.2230  val IoU 0.0010  val Dice 0.0020  (1.6s)\n"}
+,{"stream_name":"stdout","time":68.413431121,"data":"[no] epoch  3  loss 1.1386  val IoU 0.3287  val Dice 0.4948  (1.6s)\n"}
+,{"stream_name":"stdout","time":70.020148294,"data":"[no] epoch  4  loss 1.0838  val IoU 0.4950  val Dice 0.6622  (1.6s)\n"}
+,{"stream_name":"stdout","time":71.625121946,"data":"[no] epoch  5  loss 1.0215  val IoU 0.4544  val Dice 0.6249  (1.6s)\n"}
+,{"stream_name":"stdout","time":73.228469574,"data":"[no] epoch  6  loss 0.9810  val IoU 0.5511  val Dice 0.7106  (1.6s)\n"}
+,{"stream_name":"stdout","time":74.837362591,"data":"[no] epoch  7  loss 0.9295  val IoU 0.5128  val Dice 0.6779  (1.6s)\n"}
+,{"stream_name":"stdout","time":76.448170103,"data":"[no] epoch  8  loss 0.8941  val IoU 0.5851  val Dice 0.7382  (1.6s)\n"}
+,{"stream_name":"stdout","time":78.753421902,"data":"[bilinear] epoch  1  loss 1.2769  val IoU 0.0000  val Dice 0.0000  (2.3s)\n"}
+,{"stream_name":"stdout","time":81.069443491,"data":"[bilinear] epoch  2  loss 1.1322  val IoU 0.1174  val Dice 0.2101  (2.3s)\n"}
+,{"stream_name":"stdout","time":83.398027624,"data":"[bilinear] epoch  3  loss 1.0354  val IoU 0.1701  val Dice 0.2908  (2.3s)\n"}
+,{"stream_name":"stdout","time":85.735198106,"data":"[bilinear] epoch  4  loss 0.9826  val IoU 0.5005  val Dice 0.6671  (2.3s)\n"}
+,{"stream_name":"stdout","time":88.091184978,"data":"[bilinear] epoch  5  loss 0.9179  val IoU 0.4908  val Dice 0.6585  (2.4s)\n"}
+,{"stream_name":"stdout","time":90.455090549,"data":"[bilinear] epoch  6  loss 0.8589  val IoU 0.4783  val Dice 0.6471  (2.4s)\n"}
+,{"stream_name":"stdout","time":92.835029281,"data":"[bilinear] epoch  7  loss 0.8241  val IoU 0.5550  val Dice 0.7138  (2.4s)\n"}
+,{"stream_name":"stdout","time":95.242272841,"data":"[bilinear] epoch  8  loss 0.7926  val IoU 0.5477  val Dice 0.7077  (2.4s)\n"}
+,{"stream_name":"stdout","time":97.140044923,"data":"[BCE] epoch  1  loss 0.2050  val IoU 0.5821  val Dice 0.7358  (1.9s)\n"}
+,{"stream_name":"stdout","time":99.05623325,"data":"[BCE] epoch  2  loss 0.1878  val IoU 0.6154  val Dice 0.7619  (1.9s)\n"}
+,{"stream_name":"stdout","time":100.990775738,"data":"[BCE] epoch  3  loss 0.1702  val IoU 0.6374  val Dice 0.7785  (1.9s)\n"}
+,{"stream_name":"stdout","time":102.962024585,"data":"[BCE] epoch  4  loss 0.1616  val IoU 0.5725  val Dice 0.7282  (2.0s)\n"}
+,{"stream_name":"stdout","time":104.928418641,"data":"[BCE] epoch  5  loss 0.1537  val IoU 0.6634  val Dice 0.7976  (2.0s)\n"}
+,{"stream_name":"stdout","time":106.89544049,"data":"[BCE] epoch  6  loss 0.1461  val IoU 0.4629  val Dice 0.6329  (2.0s)\n"}
+,{"stream_name":"stdout","time":108.864015471,"data":"[BCE] epoch  7  loss 0.1490  val IoU 0.5963  val Dice 0.7471  (2.0s)\n"}
+,{"stream_name":"stdout","time":110.83495439000001,"data":"[BCE] epoch  8  loss 0.1527  val IoU 0.6210  val Dice 0.7662  (2.0s)\n"}
+,{"stream_name":"stdout","time":110.834986089,"data":"\n"}
+,{"stream_name":"stdout","time":110.834991696,"data":"--- task2b_ablations ---\n"}
+,{"stream_name":"stdout","time":110.834996563,"data":"                                        model  params  best_epoch  val_IoU  val_Dice  s_per_epoch\n"}
+,{"stream_name":"stdout","time":110.835001776,"data":"                          no skip connections  434353           8   0.5851    0.7382       1.5990\n"}
+,{"stream_name":"stdout","time":110.835006922,"data":"                         bilinear up-sampling  536385           7   0.5550    0.7138       2.3454\n"}
+,{"stream_name":"stdout","time":110.835011648,"data":"                                     BCE only  482737           5   0.6634    0.7976       1.9480\n"}
+,{"stream_name":"stdout","time":110.835017005,"data":"full (15 epochs, transpose + skips, BCE+Dice)  482737          15   0.6408    0.7811       1.7954\n"}
+,{"stream_name":"stdout","time":110.83502203,"data":"table   -\u003e task2b_ablations.csv\n"}
+,{"stream_name":"stdout","time":110.839079374,"data":"figure  -\u003e task2b_ablations.png\n"}
+,{"stream_name":"stderr","time":114.018697986,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":114.019251035,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":114.019267949,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":114.019275033,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":114.019295625,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":114.019301706,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":114.019307543,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":114.019312651,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":114.019317003,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":114.019320883,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":114.01932491,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":114.0193291,"data":"Exception encountered at \"In [9]\":\n"}
+,{"stream_name":"stderr","time":114.019333268,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":114.019347667,"data":"AttributeError                            Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":114.019351436,"data":"/tmp/ipykernel_23/2157292087.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":114.0193553,"data":"----\u003e 1 pte = unet_probs(model_full, X_te)\n"}
+,{"stream_name":"stderr","time":114.019359195,"data":"      2 pred_te = (pte \u003e best_thr).astype(np.uint8)\n"}
+,{"stream_name":"stderr","time":114.019362841,"data":"      3 test_scores = seg_scores([p for p in pred_te], [y for y in Y_te])\n"}
+,{"stream_name":"stderr","time":114.019367816,"data":"      4 t2c = pd.DataFrame([{\"metric\": k, \"value\": round(v, 4)} for k, v in test_scores.items()])\n"}
+,{"stream_name":"stderr","time":114.019371517,"data":"      5 savetable(t2c, \"task2c_test_metrics\")\n"}
+,{"stream_name":"stderr","time":114.01937478,"data":"\n"}
+,{"stream_name":"stderr","time":114.019377778,"data":"/tmp/ipykernel_23/3411612753.py in unet_probs(model, X)\n"}
+,{"stream_name":"stderr","time":114.019381782,"data":"      8     with torch.no_grad():\n"}
+,{"stream_name":"stderr","time":114.019385572,"data":"      9         for i in range(0, len(X), 8):\n"}
+,{"stream_name":"stderr","time":114.019388718,"data":"---\u003e 10             out.append(torch.sigmoid(model(X[i:i + 8].to(DEVICE))).cpu())\n"}
+,{"stream_name":"stderr","time":114.019392138,"data":"     11     return torch.cat(out).numpy()[:, 0]\n"}
+,{"stream_name":"stderr","time":114.019395633,"data":"     12 \n"}
+,{"stream_name":"stderr","time":114.019399076,"data":"\n"}
+,{"stream_name":"stderr","time":114.01940226,"data":"AttributeError: 'numpy.ndarray' object has no attribute 'to'\n"}
+,{"stream_name":"stderr","time":114.019405676,"data":"\n"}
+,{"stream_name":"stderr","time":116.150589064,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":116.15061758,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":116.292518494,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":116.292548135,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":117.019011316,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":117.108941584,"data":"[NbConvertApp] Writing 116367 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":119.561321116,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":120.470016085,"data":"[NbConvertApp] Writing 786947 bytes to __results__.html\n"}
+]

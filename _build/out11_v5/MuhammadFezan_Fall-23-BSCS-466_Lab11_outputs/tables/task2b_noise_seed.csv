@@ -1,0 +1,73 @@
+noise sigma,criterion,smoothing,seed,reference,IoU
+5,fixed,none,centre,1 px,1.0
+5,fixed,none,centre,5x5 mean,1.0
+5,fixed,none,edge,1 px,1.0
+5,fixed,none,edge,5x5 mean,0.0004
+5,mean,none,centre,1 px,1.0
+5,mean,none,centre,5x5 mean,1.0
+5,mean,none,edge,1 px,1.0
+5,mean,none,edge,5x5 mean,0.0002
+5,neighbour,none,centre,1 px,1.0
+5,neighbour,none,centre,5x5 mean,1.0
+5,neighbour,none,edge,1 px,1.0
+5,neighbour,none,edge,5x5 mean,0.0242
+5,fixed,Gaussian 1.5,centre,1 px,0.9825
+5,fixed,Gaussian 1.5,centre,5x5 mean,0.9798
+5,fixed,Gaussian 1.5,edge,1 px,0.0043
+5,fixed,Gaussian 1.5,edge,5x5 mean,0.0049
+5,mean,Gaussian 1.5,centre,1 px,0.9899
+5,mean,Gaussian 1.5,centre,5x5 mean,0.9899
+5,mean,Gaussian 1.5,edge,1 px,0.0003
+5,mean,Gaussian 1.5,edge,5x5 mean,0.0004
+5,neighbour,Gaussian 1.5,centre,1 px,0.0226
+5,neighbour,Gaussian 1.5,centre,5x5 mean,0.0226
+5,neighbour,Gaussian 1.5,edge,1 px,0.0226
+5,neighbour,Gaussian 1.5,edge,5x5 mean,0.0226
+15,fixed,none,centre,1 px,0.2809
+15,fixed,none,centre,5x5 mean,0.9906
+15,fixed,none,edge,1 px,0.9804
+15,fixed,none,edge,5x5 mean,0.0031
+15,mean,none,centre,1 px,0.9926
+15,mean,none,centre,5x5 mean,0.9926
+15,mean,none,edge,1 px,0.9919
+15,mean,none,edge,5x5 mean,0.0002
+15,neighbour,none,centre,1 px,0.0232
+15,neighbour,none,centre,5x5 mean,0.0232
+15,neighbour,none,edge,1 px,0.0232
+15,neighbour,none,edge,5x5 mean,0.0232
+15,fixed,Gaussian 1.5,centre,1 px,0.9832
+15,fixed,Gaussian 1.5,centre,5x5 mean,0.9798
+15,fixed,Gaussian 1.5,edge,1 px,0.0054
+15,fixed,Gaussian 1.5,edge,5x5 mean,0.0065
+15,mean,Gaussian 1.5,centre,1 px,0.9858
+15,mean,Gaussian 1.5,centre,5x5 mean,0.9858
+15,mean,Gaussian 1.5,edge,1 px,0.0003
+15,mean,Gaussian 1.5,edge,5x5 mean,0.0004
+15,neighbour,Gaussian 1.5,centre,1 px,0.0226
+15,neighbour,Gaussian 1.5,centre,5x5 mean,0.0226
+15,neighbour,Gaussian 1.5,edge,1 px,0.0226
+15,neighbour,Gaussian 1.5,edge,5x5 mean,0.0226
+30,fixed,none,centre,1 px,0.0007
+30,fixed,none,centre,5x5 mean,0.7934
+30,fixed,none,edge,1 px,0.746
+30,fixed,none,edge,5x5 mean,0.0079
+30,mean,none,centre,1 px,0.0007
+30,mean,none,centre,5x5 mean,0.8026
+30,mean,none,edge,1 px,0.7981
+30,mean,none,edge,5x5 mean,0.0007
+30,neighbour,none,centre,1 px,0.0007
+30,neighbour,none,centre,5x5 mean,0.0224
+30,neighbour,none,edge,1 px,0.0224
+30,neighbour,none,edge,5x5 mean,0.0224
+30,fixed,Gaussian 1.5,centre,1 px,0.9799
+30,fixed,Gaussian 1.5,centre,5x5 mean,0.9785
+30,fixed,Gaussian 1.5,edge,1 px,0.0059
+30,fixed,Gaussian 1.5,edge,5x5 mean,0.0066
+30,mean,Gaussian 1.5,centre,1 px,0.9798
+30,mean,Gaussian 1.5,centre,5x5 mean,0.9798
+30,mean,Gaussian 1.5,edge,1 px,0.0004
+30,mean,Gaussian 1.5,edge,5x5 mean,0.0005
+30,neighbour,Gaussian 1.5,centre,1 px,0.0226
+30,neighbour,Gaussian 1.5,centre,5x5 mean,0.0226
+30,neighbour,Gaussian 1.5,edge,1 px,0.0226
+30,neighbour,Gaussian 1.5,edge,5x5 mean,0.0226

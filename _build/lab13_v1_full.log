@@ -1,0 +1,96 @@
+[{"stream_name":"stderr","time":8.440881848,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.440943124,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.440948402,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.440951910999999,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.078264867,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.078297558,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.078302453,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.078306302,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":24.78345226,"data":"torch 2.11.0+cu130 | torchvision 0.26.0+cu130 | device: cuda\n"}
+,{"stream_name":"stderr","time":25.026557534,"data":"\r  0%|          | 0.00/9.91M [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":25.130558478,"data":"\r  0%|          | 0.00/9.91M [00:00\u003c?, ?B/s]\r  6%|▌         | 557k/9.91M [00:00\u003c00:01, 5.40MB/s]\n"}
+,{"stream_name":"stderr","time":25.217223441,"data":"\r  6%|▌         | 557k/9.91M [00:00\u003c00:01, 5.40MB/s]\r100%|██████████| 9.91M/9.91M [00:00\u003c00:00, 52.2MB/s]\n"}
+,{"stream_name":"stderr","time":25.227980201,"data":"\r100%|██████████| 9.91M/9.91M [00:00\u003c00:00, 52.2MB/s]\n"}
+,{"stream_name":"stderr","time":25.228002882,"data":"\n"}
+,{"stream_name":"stderr","time":25.228006774,"data":"\n"}
+,{"stream_name":"stderr","time":25.646646992,"data":"\r  0%|          | 0.00/28.9k [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":25.66421796,"data":"\r  0%|          | 0.00/28.9k [00:00\u003c?, ?B/s]\r100%|██████████| 28.9k/28.9k [00:00\u003c00:00, 1.72MB/s]\n"}
+,{"stream_name":"stderr","time":25.847192061,"data":"\r100%|██████████| 28.9k/28.9k [00:00\u003c00:00, 1.72MB/s]\n"}
+,{"stream_name":"stderr","time":25.847225036,"data":"\n"}
+,{"stream_name":"stderr","time":25.847257351,"data":"\n"}
+,{"stream_name":"stderr","time":25.862262895,"data":"\r  0%|          | 0.00/1.65M [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":25.96851504,"data":"\r  0%|          | 0.00/1.65M [00:00\u003c?, ?B/s]\r 85%|████████▌ | 1.41M/1.65M [00:00\u003c00:00, 13.4MB/s]\n"}
+,{"stream_name":"stderr","time":25.969684703,"data":"\r 85%|████████▌ | 1.41M/1.65M [00:00\u003c00:00, 13.4MB/s]\r100%|██████████| 1.65M/1.65M [00:00\u003c00:00, 15.4MB/s]\n"}
+,{"stream_name":"stderr","time":26.063219091,"data":"\r100%|██████████| 1.65M/1.65M [00:00\u003c00:00, 15.4MB/s]\n"}
+,{"stream_name":"stderr","time":26.063277983,"data":"\n"}
+,{"stream_name":"stderr","time":26.063283999,"data":"\n"}
+,{"stream_name":"stderr","time":26.190397451,"data":"\r  0%|          | 0.00/4.54k [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":26.191513461,"data":"\r  0%|          | 0.00/4.54k [00:00\u003c?, ?B/s]\r100%|██████████| 4.54k/4.54k [00:00\u003c00:00, 12.6MB/s]\n"}
+,{"stream_name":"stderr","time":26.392027653,"data":"\r100%|██████████| 4.54k/4.54k [00:00\u003c00:00, 12.6MB/s]\n"}
+,{"stream_name":"stderr","time":26.39206589,"data":"\n"}
+,{"stream_name":"stderr","time":26.392071444,"data":"\n"}
+,{"stream_name":"stdout","time":26.734892358,"data":"MNIST train/val: torch.Size([10000, 28, 28]) torch.Size([10000, 28, 28])\n"}
+,{"stream_name":"stdout","time":26.734924276,"data":"pixel tokens: torch.Size([10000, 196]) values: [0, 1, 2, 3]\n"}
+,{"stream_name":"stdout","time":26.964197656,"data":"no-mask   max |mine - SDPA| = 4.768e-07\n"}
+,{"stream_name":"stdout","time":26.964256011,"data":"causal    max |mine - SDPA| = 2.384e-07\n"}
+,{"stream_name":"stdout","time":26.964264171,"data":"SDPA boolean convention: True = allowed to attend\n"}
+,{"stream_name":"stderr","time":30.655170281,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":30.655740438,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":30.655755526,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":30.655761778,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":30.65577201,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":30.655789062,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":30.655793345,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":30.655796536,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":30.65580075,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":30.655831063,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":30.655840912,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":30.655847755,"data":"Exception encountered at \"In [3]\":\n"}
+,{"stream_name":"stderr","time":30.655850233,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":30.655852666,"data":"RuntimeError                              Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":30.65585518,"data":"/tmp/ipykernel_23/1348470934.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":30.6558577,"data":"     44 probe_mha = nn.MultiheadAttention(8, 2, batch_first=True).eval()\n"}
+,{"stream_name":"stderr","time":30.655860127,"data":"     45 with torch.no_grad():\n"}
+,{"stream_name":"stderr","time":30.655862744,"data":"---\u003e 46     o_keep, _ = probe_mha(pq, pq, pq, attn_mask=torch.tensor([[True, True, False]]))\n"}
+,{"stream_name":"stderr","time":30.655865165,"data":"     47     o_block, _ = probe_mha(pq, pq, pq, attn_mask=torch.tensor([[False, False, True]]))\n"}
+,{"stream_name":"stderr","time":30.655867444,"data":"     48 mha_true_blocks = torch.allclose(manual_keep01, o_block, atol=1e-6)\n"}
+,{"stream_name":"stderr","time":30.655869664,"data":"\n"}
+,{"stream_name":"stderr","time":30.655871858,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py in _wrapped_call_impl(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":30.655874224,"data":"   1777             return self._compiled_call_impl(*args, **kwargs)  # type: ignore[misc]\n"}
+,{"stream_name":"stderr","time":30.655886039,"data":"   1778         else:\n"}
+,{"stream_name":"stderr","time":30.655888389,"data":"-\u003e 1779             return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":30.655890677,"data":"   1780 \n"}
+,{"stream_name":"stderr","time":30.655892799,"data":"   1781     # torchrec tests the code consistency with the following code\n"}
+,{"stream_name":"stderr","time":30.655895063,"data":"\n"}
+,{"stream_name":"stderr","time":30.655897679,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py in _call_impl(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":30.655914337,"data":"   1788                 or _global_backward_pre_hooks or _global_backward_hooks\n"}
+,{"stream_name":"stderr","time":30.655918529,"data":"   1789                 or _global_forward_hooks or _global_forward_pre_hooks):\n"}
+,{"stream_name":"stderr","time":30.655922619000002,"data":"-\u003e 1790             return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":30.655926275,"data":"   1791 \n"}
+,{"stream_name":"stderr","time":30.655930044,"data":"   1792         result = None\n"}
+,{"stream_name":"stderr","time":30.65593391,"data":"\n"}
+,{"stream_name":"stderr","time":30.655937126,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/activation.py in forward(self, query, key, value, key_padding_mask, need_weights, attn_mask, average_attn_weights, is_causal)\n"}
+,{"stream_name":"stderr","time":30.655940898,"data":"   1424                 )\n"}
+,{"stream_name":"stderr","time":30.655944136,"data":"   1425             if not why_not_fast_path:\n"}
+,{"stream_name":"stderr","time":30.655949103,"data":"-\u003e 1426                 merged_mask, mask_type = self.merge_masks(\n"}
+,{"stream_name":"stderr","time":30.655956385,"data":"   1427                     attn_mask, key_padding_mask, query\n"}
+,{"stream_name":"stderr","time":30.655958781,"data":"   1428                 )\n"}
+,{"stream_name":"stderr","time":30.655960954,"data":"\n"}
+,{"stream_name":"stderr","time":30.655963024,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/activation.py in merge_masks(self, attn_mask, key_padding_mask, query)\n"}
+,{"stream_name":"stderr","time":30.655966013,"data":"   1552                 attn_mask_expanded = attn_mask.view(batch_size, -1, seq_len, seq_len)\n"}
+,{"stream_name":"stderr","time":30.655968302,"data":"   1553             else:  # attn_mask.dim() == 2:\n"}
+,{"stream_name":"stderr","time":30.655970491,"data":"-\u003e 1554                 attn_mask_expanded = attn_mask.view(1, 1, seq_len, seq_len).expand(\n"}
+,{"stream_name":"stderr","time":30.655972848,"data":"   1555                     batch_size, self.num_heads, -1, -1\n"}
+,{"stream_name":"stderr","time":30.655975072,"data":"   1556                 )\n"}
+,{"stream_name":"stderr","time":30.655977297,"data":"\n"}
+,{"stream_name":"stderr","time":30.655979452,"data":"RuntimeError: shape '[1, 1, 3, 3]' is invalid for input of size 3\n"}
+,{"stream_name":"stderr","time":30.655981691,"data":"\n"}
+,{"stream_name":"stderr","time":33.003662736,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":33.003695683,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":33.165165315,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":33.165191943,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":33.937280394,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":34.023512935,"data":"[NbConvertApp] Writing 93411 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":36.610060577,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":37.466772636,"data":"[NbConvertApp] Writing 673776 bytes to __results__.html\n"}
+]

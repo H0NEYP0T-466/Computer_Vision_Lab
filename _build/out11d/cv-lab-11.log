@@ -1,0 +1,409 @@
+[{"stream_name":"stderr","time":9.292710087,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.292771657,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.292776789,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.292779608,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.066535259,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.066655652,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.066674984,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.066680713,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.85429606,"data":"OpenCV 4.14.0 | output: /content/MuhammadFezan_Fall-23-BSCS-466_Lab11_outputs\n"}
+,{"stream_name":"stdout","time":16.577770319,"data":"coins (303, 384) | page (191, 384) | astronaut (512, 512, 3) | coffee (400, 600, 3) | chelsea (300, 451, 3)\n"}
+,{"stream_name":"stdout","time":16.918748694,"data":"\n"}
+,{"stream_name":"stdout","time":16.918791826,"data":"--- task1a_otsu_verification ---\n"}
+,{"stream_name":"stdout","time":16.918798117,"data":"        image  otsu(mine)  otsu(skimage)  otsu(cv2)  binary diff vs skimage %  binary diff vs cv2 %\n"}
+,{"stream_name":"stdout","time":16.918802638,"data":"        coins         107            107        107                       0.0                   0.0\n"}
+,{"stream_name":"stdout","time":16.918807391,"data":"synth(seed=0)         133            133        133                       0.0                   0.0\n"}
+,{"stream_name":"stdout","time":16.918811735,"data":"synth(seed=1)         130            130        130                       0.0                   0.0\n"}
+,{"stream_name":"stdout","time":16.918815824,"data":"synth(seed=2)         135            135        135                       0.0                   0.0\n"}
+,{"stream_name":"stdout","time":16.918819696,"data":"synth(seed=3)         130            130        130                       0.0                   0.0\n"}
+,{"stream_name":"stdout","time":16.918823962,"data":"synth(seed=4)         137            137        137                       0.0                   0.0\n"}
+,{"stream_name":"stdout","time":16.918827713,"data":"table   -\u003e task1a_otsu_verification.csv\n"}
+,{"stream_name":"stdout","time":16.91883219,"data":"max |sigma_w^2 + sigma_b^2 - sigma_T^2| over every valid t, coins + 5 synth images: 5.457e-12\n"}
+,{"stream_name":"stdout","time":17.47281282,"data":"figure  -\u003e task1a_otsu_curve.png\n"}
+,{"stream_name":"stdout","time":17.472854346,"data":"multi-Otsu3 on gray astronaut: mine (68, 155), skimage [68, 155]\n"}
+,{"stream_name":"stdout","time":17.651929589,"data":"\n"}
+,{"stream_name":"stdout","time":17.651968289,"data":"--- task1b_local_verification ---\n"}
+,{"stream_name":"stdout","time":17.651974036,"data":"    method  block  max |mean diff| vs cv2  binary diff vs cv2 %  binary diff vs cv2 (float T) %  diff vs skimage %\n"}
+,{"stream_name":"stdout","time":17.651978611,"data":"local mean     11                0.000008                   0.0                        1.743333                NaN\n"}
+,{"stream_name":"stdout","time":17.651982847,"data":"   sauvola     11                     NaN                   NaN                             NaN           0.000833\n"}
+,{"stream_name":"stdout","time":17.652006762,"data":"local mean     25                0.000008                   0.0                        1.674167                NaN\n"}
+,{"stream_name":"stdout","time":17.652011916,"data":"   sauvola     25                     NaN                   NaN                             NaN           0.000833\n"}
+,{"stream_name":"stdout","time":17.652015814,"data":"local mean     51                0.000008                   0.0                        1.482500                NaN\n"}
+,{"stream_name":"stdout","time":17.652019656,"data":"   sauvola     51                     NaN                   NaN                             NaN           0.001667\n"}
+,{"stream_name":"stdout","time":17.652023498,"data":"local mean    101                0.000008                   0.0                        1.420000                NaN\n"}
+,{"stream_name":"stdout","time":17.652027658,"data":"   sauvola    101                     NaN                   NaN                             NaN           0.007500\n"}
+,{"stream_name":"stdout","time":17.652031565,"data":"table   -\u003e task1b_local_verification.csv\n"}
+,{"stream_name":"stdout","time":17.652036086,"data":"note: with a float threshold the local-mean binaries differ from cv2 by ~1.6% purely because cv2 rounds the adaptive threshold to 8 bits; with the same quantisation the implementations agree exactly.\n"}
+,{"stream_name":"stdout","time":17.83093392,"data":"\n"}
+,{"stream_name":"stdout","time":17.830969124,"data":"--- task1b_textpage_comparison ---\n"}
+,{"stream_name":"stdout","time":17.83097436,"data":"           method block  IoU     F1\n"}
+,{"stream_name":"stdout","time":17.83097864,"data":"      global Otsu     -  0.0 0.0000\n"}
+,{"stream_name":"stdout","time":17.83098253,"data":"    adaptive mean    11  0.0 0.0000\n"}
+,{"stream_name":"stdout","time":17.830986627,"data":"adaptive Gaussian    11  0.0 0.0001\n"}
+,{"stream_name":"stdout","time":17.830990256,"data":"          Sauvola    11  0.0 0.0000\n"}
+,{"stream_name":"stdout","time":17.830994,"data":"    adaptive mean    25  0.0 0.0000\n"}
+,{"stream_name":"stdout","time":17.830998373,"data":"adaptive Gaussian    25  0.0 0.0000\n"}
+,{"stream_name":"stdout","time":17.831001056,"data":"          Sauvola    25  0.0 0.0000\n"}
+,{"stream_name":"stdout","time":17.831003532,"data":"    adaptive mean    51  0.0 0.0000\n"}
+,{"stream_name":"stdout","time":17.831006175,"data":"adaptive Gaussian    51  0.0 0.0000\n"}
+,{"stream_name":"stdout","time":17.831008661,"data":"          Sauvola    51  0.0 0.0000\n"}
+,{"stream_name":"stdout","time":17.831011511,"data":"    adaptive mean   101  0.0 0.0000\n"}
+,{"stream_name":"stdout","time":17.831014101,"data":"adaptive Gaussian   101  0.0 0.0000\n"}
+,{"stream_name":"stdout","time":17.831016544,"data":"          Sauvola   101  0.0 0.0000\n"}
+,{"stream_name":"stdout","time":17.831018937,"data":"table   -\u003e task1b_textpage_comparison.csv\n"}
+,{"stream_name":"stdout","time":17.83102184,"data":"\n"}
+,{"stream_name":"stdout","time":17.831024276,"data":"--- task1b_synth_comparison ---\n"}
+,{"stream_name":"stdout","time":17.831027673,"data":"           method block    IoU\n"}
+,{"stream_name":"stdout","time":17.831031225,"data":"      global Otsu     - 0.9272\n"}
+,{"stream_name":"stdout","time":17.831034885,"data":"    adaptive mean    11 0.1115\n"}
+,{"stream_name":"stdout","time":17.831038496,"data":"adaptive Gaussian    11 0.1033\n"}
+,{"stream_name":"stdout","time":17.831042096,"data":"          Sauvola    11 0.0971\n"}
+,{"stream_name":"stdout","time":17.831045867,"data":"    adaptive mean    25 0.1375\n"}
+,{"stream_name":"stdout","time":17.83104956,"data":"adaptive Gaussian    25 0.1217\n"}
+,{"stream_name":"stdout","time":17.831070252,"data":"          Sauvola    25 0.1028\n"}
+,{"stream_name":"stdout","time":17.831074664,"data":"    adaptive mean    51 0.1609\n"}
+,{"stream_name":"stdout","time":17.831078384,"data":"adaptive Gaussian    51 0.1439\n"}
+,{"stream_name":"stdout","time":17.831082358,"data":"          Sauvola    51 0.1105\n"}
+,{"stream_name":"stdout","time":17.831087165,"data":"    adaptive mean   101 0.1770\n"}
+,{"stream_name":"stdout","time":17.831090963,"data":"adaptive Gaussian   101 0.1642\n"}
+,{"stream_name":"stdout","time":17.831094736,"data":"          Sauvola   101 0.1117\n"}
+,{"stream_name":"stdout","time":17.831098567,"data":"table   -\u003e task1b_synth_comparison.csv\n"}
+,{"stream_name":"stdout","time":19.670460737,"data":"figure  -\u003e task1b_textpage_methods.png\n"}
+,{"stream_name":"stdout","time":20.040281573,"data":"figure  -\u003e task1b_page.png\n"}
+,{"stream_name":"stdout","time":20.247169324,"data":"\n"}
+,{"stream_name":"stdout","time":20.247206171,"data":"--- task1c_coins ---\n"}
+,{"stream_name":"stdout","time":20.247211039,"data":" coin  area_px  centroid_x  centroid_y\n"}
+,{"stream_name":"stdout","time":20.247214904,"data":"    1     8600   85.835233   23.069302\n"}
+,{"stream_name":"stdout","time":20.247219076,"data":"    2       25  300.280000    0.800000\n"}
+,{"stream_name":"stdout","time":20.247223002,"data":"    3     2551  334.031752   43.535868\n"}
+,{"stream_name":"stdout","time":20.247226946,"data":"    4     1678  155.197259   50.766985\n"}
+,{"stream_name":"stdout","time":20.247230729,"data":"    5     1638  215.155067   51.027473\n"}
+,{"stream_name":"stdout","time":20.247234447,"data":"    6     1157  275.036301   52.539326\n"}
+,{"stream_name":"stdout","time":20.24723844,"data":"    7     1136  100.160211   56.192782\n"}
+,{"stream_name":"stdout","time":20.247242172,"data":"    8     1867  270.773969  118.957151\n"}
+,{"stream_name":"stdout","time":20.247245713,"data":"    9     1316   44.735562  124.233283\n"}
+,{"stream_name":"stdout","time":20.24724935,"data":"   10     1165  205.627468  123.224034\n"}
+,{"stream_name":"stdout","time":20.247252701,"data":"   11     1117  336.562220  125.106535\n"}
+,{"stream_name":"stdout","time":20.247256248,"data":"   12     1129  102.270151  125.558016\n"}
+,{"stream_name":"stdout","time":20.247267729,"data":"   13     1102  153.578947  127.249546\n"}
+,{"stream_name":"stdout","time":20.247270333,"data":"   14     3054  347.514735  186.066798\n"}
+,{"stream_name":"stdout","time":20.247272884,"data":"   15     1694  212.280992  193.036009\n"}
+,{"stream_name":"stdout","time":20.247275409,"data":"   16     1425  274.448421  193.150175\n"}
+,{"stream_name":"stdout","time":20.24727798,"data":"   17     1470  101.692517  195.415646\n"}
+,{"stream_name":"stdout","time":20.247280513,"data":"   18     1092   43.423993  196.958791\n"}
+,{"stream_name":"stdout","time":20.24728355,"data":"   19     1153  154.049436  197.682567\n"}
+,{"stream_name":"stdout","time":20.24728608,"data":"   20     2088   46.097701  259.772031\n"}
+,{"stream_name":"stdout","time":20.247288435,"data":"   21     1990  172.510050  260.436181\n"}
+,{"stream_name":"stdout","time":20.247291036,"data":"   22     1724  244.176334  263.483179\n"}
+,{"stream_name":"stdout","time":20.247293413,"data":"   23     1956  300.765337  263.129857\n"}
+,{"stream_name":"stdout","time":20.247295817,"data":"   24     1370  113.704380  265.864964\n"}
+,{"stream_name":"stdout","time":20.247298208,"data":"   25     1490  358.361074  267.939597\n"}
+,{"stream_name":"stdout","time":20.24730075,"data":"table   -\u003e task1c_coins.csv\n"}
+,{"stream_name":"stdout","time":20.247319573,"data":"number of coins found: 25\n"}
+,{"stream_name":"stdout","time":20.247322129,"data":"\n"}
+,{"stream_name":"stdout","time":20.247324443,"data":"--- task1c_noise_iou ---\n"}
+,{"stream_name":"stdout","time":20.247327073,"data":" sigma pre-smoothing    IoU\n"}
+,{"stream_name":"stdout","time":20.247329504,"data":"     0          none 1.0000\n"}
+,{"stream_name":"stdout","time":20.247331857,"data":"     0  Gaussian 1.5 0.9920\n"}
+,{"stream_name":"stdout","time":20.247334205,"data":"     0      median 5 0.9893\n"}
+,{"stream_name":"stdout","time":20.247336665,"data":"    10          none 1.0000\n"}
+,{"stream_name":"stdout","time":20.247338989,"data":"    10  Gaussian 1.5 0.9912\n"}
+,{"stream_name":"stdout","time":20.247341321,"data":"    10      median 5 0.9893\n"}
+,{"stream_name":"stdout","time":20.247343693,"data":"    20          none 0.8230\n"}
+,{"stream_name":"stdout","time":20.247346304,"data":"    20  Gaussian 1.5 0.9866\n"}
+,{"stream_name":"stdout","time":20.247348656,"data":"    20      median 5 0.9869\n"}
+,{"stream_name":"stdout","time":20.247351113,"data":"    40          none 0.2154\n"}
+,{"stream_name":"stdout","time":20.24735346,"data":"    40  Gaussian 1.5 0.9650\n"}
+,{"stream_name":"stdout","time":20.24735587,"data":"    40      median 5 0.9556\n"}
+,{"stream_name":"stdout","time":20.247358294,"data":"table   -\u003e task1c_noise_iou.csv\n"}
+,{"stream_name":"stdout","time":20.780547504,"data":"figure  -\u003e task1c_noise_iou.png\n"}
+,{"stream_name":"stdout","time":20.780592902,"data":"small-object image: coverage 1.80%, Otsu t=92 IoU 0.039, triangle t=138 IoU 0.891\n"}
+,{"stream_name":"stdout","time":21.475481585,"data":"figure  -\u003e task1c_small_objects.png\n"}
+,{"stream_name":"stdout","time":21.691646037,"data":"queue 0.067s vs dilation 0.027s, identical region: True, area 20049 px\n"}
+,{"stream_name":"stdout","time":34.443240741,"data":"figure  -\u003e task2a_leakage.png\n"}
+,{"stream_name":"stdout","time":34.443289591,"data":"\n"}
+,{"stream_name":"stdout","time":34.443295316,"data":"--- task2a_leakage_points ---\n"}
+,{"stream_name":"stdout","time":34.443299657,"data":"criterion  leak_tolerance  area_at_leak\n"}
+,{"stream_name":"stdout","time":34.44330373,"data":"    fixed              56         53804\n"}
+,{"stream_name":"stdout","time":34.443307629,"data":"     mean              48         71695\n"}
+,{"stream_name":"stdout","time":34.443311468,"data":"neighbour              16         91142\n"}
+,{"stream_name":"stdout","time":34.443315289,"data":"table   -\u003e task2a_leakage_points.csv\n"}
+,{"stream_name":"stdout","time":34.948039291,"data":"tuned tolerance (seeds 0-4, mean criterion): 40\n"}
+,{"stream_name":"stdout","time":46.21247097,"data":"\n"}
+,{"stream_name":"stdout","time":46.212518023,"data":"--- task2b_noise_seed ---\n"}
+,{"stream_name":"stdout","time":46.212524891,"data":" noise sigma criterion    smoothing   seed reference    IoU\n"}
+,{"stream_name":"stdout","time":46.212530094,"data":"           5     fixed         none centre      1 px 1.0000\n"}
+,{"stream_name":"stdout","time":46.2125348,"data":"           5     fixed         none centre  5x5 mean 1.0000\n"}
+,{"stream_name":"stdout","time":46.212539267,"data":"           5     fixed         none   edge      1 px 1.0000\n"}
+,{"stream_name":"stdout","time":46.212544167,"data":"           5     fixed         none   edge  5x5 mean 0.0004\n"}
+,{"stream_name":"stdout","time":46.212548878,"data":"           5      mean         none centre      1 px 1.0000\n"}
+,{"stream_name":"stdout","time":46.212569445,"data":"           5      mean         none centre  5x5 mean 1.0000\n"}
+,{"stream_name":"stdout","time":46.212573315,"data":"           5      mean         none   edge      1 px 1.0000\n"}
+,{"stream_name":"stdout","time":46.212576978,"data":"           5      mean         none   edge  5x5 mean 0.0002\n"}
+,{"stream_name":"stdout","time":46.212580453,"data":"           5 neighbour         none centre      1 px 1.0000\n"}
+,{"stream_name":"stdout","time":46.212584396,"data":"           5 neighbour         none centre  5x5 mean 1.0000\n"}
+,{"stream_name":"stdout","time":46.212588185,"data":"           5 neighbour         none   edge      1 px 1.0000\n"}
+,{"stream_name":"stdout","time":46.212592035,"data":"           5 neighbour         none   edge  5x5 mean 0.0242\n"}
+,{"stream_name":"stdout","time":46.212595983,"data":"           5     fixed Gaussian 1.5 centre      1 px 0.9825\n"}
+,{"stream_name":"stdout","time":46.212619929,"data":"           5     fixed Gaussian 1.5 centre  5x5 mean 0.9798\n"}
+,{"stream_name":"stdout","time":46.212624488,"data":"           5     fixed Gaussian 1.5   edge      1 px 0.0043\n"}
+,{"stream_name":"stdout","time":46.212628337,"data":"           5     fixed Gaussian 1.5   edge  5x5 mean 0.0049\n"}
+,{"stream_name":"stdout","time":46.212632444,"data":"           5      mean Gaussian 1.5 centre      1 px 0.9899\n"}
+,{"stream_name":"stdout","time":46.212636254,"data":"           5      mean Gaussian 1.5 centre  5x5 mean 0.9899\n"}
+,{"stream_name":"stdout","time":46.212640371,"data":"           5      mean Gaussian 1.5   edge      1 px 0.0003\n"}
+,{"stream_name":"stdout","time":46.212644346,"data":"           5      mean Gaussian 1.5   edge  5x5 mean 0.0004\n"}
+,{"stream_name":"stdout","time":46.212648336,"data":"           5 neighbour Gaussian 1.5 centre      1 px 0.0226\n"}
+,{"stream_name":"stdout","time":46.212652309,"data":"           5 neighbour Gaussian 1.5 centre  5x5 mean 0.0226\n"}
+,{"stream_name":"stdout","time":46.212655882,"data":"           5 neighbour Gaussian 1.5   edge      1 px 0.0226\n"}
+,{"stream_name":"stdout","time":46.212660088,"data":"           5 neighbour Gaussian 1.5   edge  5x5 mean 0.0226\n"}
+,{"stream_name":"stdout","time":46.21266409,"data":"          15     fixed         none centre      1 px 0.2809\n"}
+,{"stream_name":"stdout","time":46.212667616,"data":"          15     fixed         none centre  5x5 mean 0.9906\n"}
+,{"stream_name":"stdout","time":46.212675847,"data":"          15     fixed         none   edge      1 px 0.9804\n"}
+,{"stream_name":"stdout","time":46.212679471,"data":"          15     fixed         none   edge  5x5 mean 0.0031\n"}
+,{"stream_name":"stdout","time":46.212683243,"data":"          15      mean         none centre      1 px 0.9926\n"}
+,{"stream_name":"stdout","time":46.212686576,"data":"          15      mean         none centre  5x5 mean 0.9926\n"}
+,{"stream_name":"stdout","time":46.212699212,"data":"          15      mean         none   edge      1 px 0.9919\n"}
+,{"stream_name":"stdout","time":46.212703491,"data":"          15      mean         none   edge  5x5 mean 0.0002\n"}
+,{"stream_name":"stdout","time":46.212709554,"data":"          15 neighbour         none centre      1 px 0.0232\n"}
+,{"stream_name":"stdout","time":46.212713497,"data":"          15 neighbour         none centre  5x5 mean 0.0232\n"}
+,{"stream_name":"stdout","time":46.212717459,"data":"          15 neighbour         none   edge      1 px 0.0232\n"}
+,{"stream_name":"stdout","time":46.212726159,"data":"          15 neighbour         none   edge  5x5 mean 0.0232\n"}
+,{"stream_name":"stdout","time":46.212730391,"data":"          15     fixed Gaussian 1.5 centre      1 px 0.9832\n"}
+,{"stream_name":"stdout","time":46.212741221,"data":"          15     fixed Gaussian 1.5 centre  5x5 mean 0.9798\n"}
+,{"stream_name":"stdout","time":46.212745116,"data":"          15     fixed Gaussian 1.5   edge      1 px 0.0054\n"}
+,{"stream_name":"stdout","time":46.212748752,"data":"          15     fixed Gaussian 1.5   edge  5x5 mean 0.0065\n"}
+,{"stream_name":"stdout","time":46.212752727,"data":"          15      mean Gaussian 1.5 centre      1 px 0.9858\n"}
+,{"stream_name":"stdout","time":46.212756351,"data":"          15      mean Gaussian 1.5 centre  5x5 mean 0.9858\n"}
+,{"stream_name":"stdout","time":46.212760391,"data":"          15      mean Gaussian 1.5   edge      1 px 0.0003\n"}
+,{"stream_name":"stdout","time":46.212763562,"data":"          15      mean Gaussian 1.5   edge  5x5 mean 0.0004\n"}
+,{"stream_name":"stdout","time":46.21276708,"data":"          15 neighbour Gaussian 1.5 centre      1 px 0.0226\n"}
+,{"stream_name":"stdout","time":46.212770418,"data":"          15 neighbour Gaussian 1.5 centre  5x5 mean 0.0226\n"}
+,{"stream_name":"stdout","time":46.212773844,"data":"          15 neighbour Gaussian 1.5   edge      1 px 0.0226\n"}
+,{"stream_name":"stdout","time":46.212777328,"data":"          15 neighbour Gaussian 1.5   edge  5x5 mean 0.0226\n"}
+,{"stream_name":"stdout","time":46.212780792,"data":"          30     fixed         none centre      1 px 0.0007\n"}
+,{"stream_name":"stdout","time":46.212784171,"data":"          30     fixed         none centre  5x5 mean 0.7934\n"}
+,{"stream_name":"stdout","time":46.212787586,"data":"          30     fixed         none   edge      1 px 0.7460\n"}
+,{"stream_name":"stdout","time":46.212790843,"data":"          30     fixed         none   edge  5x5 mean 0.0079\n"}
+,{"stream_name":"stdout","time":46.212795078,"data":"          30      mean         none centre      1 px 0.0007\n"}
+,{"stream_name":"stdout","time":46.212798536,"data":"          30      mean         none centre  5x5 mean 0.8026\n"}
+,{"stream_name":"stdout","time":46.212802217,"data":"          30      mean         none   edge      1 px 0.7981\n"}
+,{"stream_name":"stdout","time":46.212805652,"data":"          30      mean         none   edge  5x5 mean 0.0007\n"}
+,{"stream_name":"stdout","time":46.212809069,"data":"          30 neighbour         none centre      1 px 0.0007\n"}
+,{"stream_name":"stdout","time":46.21281264,"data":"          30 neighbour         none centre  5x5 mean 0.0224\n"}
+,{"stream_name":"stdout","time":46.212816129,"data":"          30 neighbour         none   edge      1 px 0.0224\n"}
+,{"stream_name":"stdout","time":46.212820369,"data":"          30 neighbour         none   edge  5x5 mean 0.0224\n"}
+,{"stream_name":"stdout","time":46.212824139,"data":"          30     fixed Gaussian 1.5 centre      1 px 0.9799\n"}
+,{"stream_name":"stdout","time":46.212827789,"data":"          30     fixed Gaussian 1.5 centre  5x5 mean 0.9785\n"}
+,{"stream_name":"stdout","time":46.212831293,"data":"          30     fixed Gaussian 1.5   edge      1 px 0.0059\n"}
+,{"stream_name":"stdout","time":46.212834756,"data":"          30     fixed Gaussian 1.5   edge  5x5 mean 0.0066\n"}
+,{"stream_name":"stdout","time":46.212838335,"data":"          30      mean Gaussian 1.5 centre      1 px 0.9798\n"}
+,{"stream_name":"stdout","time":46.212841688,"data":"          30      mean Gaussian 1.5 centre  5x5 mean 0.9798\n"}
+,{"stream_name":"stdout","time":46.212845963,"data":"          30      mean Gaussian 1.5   edge      1 px 0.0004\n"}
+,{"stream_name":"stdout","time":46.212849554,"data":"          30      mean Gaussian 1.5   edge  5x5 mean 0.0005\n"}
+,{"stream_name":"stdout","time":46.212858645,"data":"          30 neighbour Gaussian 1.5 centre      1 px 0.0226\n"}
+,{"stream_name":"stdout","time":46.212862846,"data":"          30 neighbour Gaussian 1.5 centre  5x5 mean 0.0226\n"}
+,{"stream_name":"stdout","time":46.2128666,"data":"          30 neighbour Gaussian 1.5   edge      1 px 0.0226\n"}
+,{"stream_name":"stdout","time":46.212870454,"data":"          30 neighbour Gaussian 1.5   edge  5x5 mean 0.0226\n"}
+,{"stream_name":"stdout","time":46.212874099,"data":"table   -\u003e task2b_noise_seed.csv\n"}
+,{"stream_name":"stdout","time":47.400615639,"data":"grad=30: SRG per-region IoU 1.000, binary IoU 1.000 | Otsu binary IoU 0.999 (16 components)\n"}
+,{"stream_name":"stdout","time":48.352770065,"data":"\n"}
+,{"stream_name":"stdout","time":48.35280969,"data":"--- task2c_srg_vs_otsu ---\n"}
+,{"stream_name":"stdout","time":48.352815564,"data":"                     method  grad  binary_IoU  per_region_IoU\n"}
+,{"stream_name":"stdout","time":48.352819852,"data":"      seeded region growing    30      1.0000             1.0\n"}
+,{"stream_name":"stdout","time":48.352823945,"data":"Otsu + connected components    30      0.9988             NaN\n"}
+,{"stream_name":"stdout","time":48.352828033,"data":"      seeded region growing    60      1.0000             1.0\n"}
+,{"stream_name":"stdout","time":48.352832008,"data":"Otsu + connected components    60      0.9272             NaN\n"}
+,{"stream_name":"stdout","time":48.352836054,"data":"table   -\u003e task2c_srg_vs_otsu.csv\n"}
+,{"stream_name":"stdout","time":48.946241829,"data":"figure  -\u003e task2c_srg_result.png\n"}
+,{"stream_name":"stdout","time":49.147088819,"data":"k-means verification on 5000 pixels: mine 10085994.5 vs sklearn 10086519.6 (relative diff 0.0001)\n"}
+,{"stream_name":"stdout","time":49.622785419,"data":"figure  -\u003e task3a_inertia_iters.png\n"}
+,{"stream_name":"stdout","time":50.272704297,"data":"\n"}
+,{"stream_name":"stdout","time":50.272739635,"data":"--- task3a_init_study ---\n"}
+,{"stream_name":"stdout","time":50.272744099,"data":"    init  n_seeds  mean_inertia  std_inertia  fraction_at_best\n"}
+,{"stream_name":"stdout","time":50.272748346,"data":"  random       20   10490305.04    365726.70               0.2\n"}
+,{"stream_name":"stdout","time":50.272752731,"data":"kmeans++       20   10269759.44    318322.51               0.4\n"}
+,{"stream_name":"stdout","time":50.272756635,"data":"table   -\u003e task3a_init_study.csv\n"}
+,{"stream_name":"stdout","time":53.424716216,"data":"\n"}
+,{"stream_name":"stdout","time":53.424776464,"data":"--- task3a_subsample ---\n"}
+,{"stream_name":"stdout","time":53.424781593,"data":"               variant      inertia  time_s\n"}
+,{"stream_name":"stdout","time":53.424785552,"data":"  fit on all 262144 px 556386203.20    3.19\n"}
+,{"stream_name":"stdout","time":53.424789451,"data":"fit on 10%, assign all 525282919.83    0.16\n"}
+,{"stream_name":"stdout","time":53.424793317,"data":"table   -\u003e task3a_subsample.csv\n"}
+,{"stream_name":"stdout","time":53.424797807,"data":"subsample: inertia ratio 0.9441, speedup 20.2x\n"}
+,{"stream_name":"stdout","time":280.076832305,"data":"\n"}
+,{"stream_name":"stdout","time":280.076877423,"data":"--- task3b_model_selection ---\n"}
+,{"stream_name":"stdout","time":280.076883182,"data":"    image feature space  k      inertia  silhouette  davies_bouldin\n"}
+,{"stream_name":"stdout","time":280.076888121,"data":"astronaut           RGB  2 1.509777e+09       0.581           0.606\n"}
+,{"stream_name":"stdout","time":280.076892995,"data":"astronaut           RGB  3 7.325929e+08       0.574           0.632\n"}
+,{"stream_name":"stdout","time":280.076910058,"data":"astronaut           RGB  4 5.563862e+08       0.575           0.730\n"}
+,{"stream_name":"stdout","time":280.076914042,"data":"astronaut           RGB  5 3.776996e+08       0.531           0.678\n"}
+,{"stream_name":"stdout","time":280.076917911,"data":"astronaut           RGB  6 2.887789e+08       0.533           0.721\n"}
+,{"stream_name":"stdout","time":280.07692175,"data":"astronaut           RGB  7 2.421785e+08       0.535           0.760\n"}
+,{"stream_name":"stdout","time":280.076925853,"data":"astronaut           RGB  8 2.074815e+08       0.502           0.723\n"}
+,{"stream_name":"stdout","time":280.076929684,"data":"astronaut           Lab  2 2.742529e+08       0.423           0.949\n"}
+,{"stream_name":"stdout","time":280.076933509,"data":"astronaut           Lab  3 8.119924e+07       0.642           0.499\n"}
+,{"stream_name":"stdout","time":280.076937336,"data":"astronaut           Lab  4 6.806783e+07       0.639           0.602\n"}
+,{"stream_name":"stdout","time":280.076941129,"data":"astronaut           Lab  5 4.981846e+07       0.603           0.671\n"}
+,{"stream_name":"stdout","time":280.076944769,"data":"astronaut           Lab  6 3.618969e+07       0.615           0.638\n"}
+,{"stream_name":"stdout","time":280.076949046,"data":"astronaut           Lab  7 3.463426e+07       0.609           0.727\n"}
+,{"stream_name":"stdout","time":280.076952761,"data":"astronaut           Lab  8 2.866885e+07       0.531           0.804\n"}
+,{"stream_name":"stdout","time":280.076956931,"data":"astronaut  Lab+pos(0.1)  2 2.152601e+08       0.477           0.890\n"}
+,{"stream_name":"stdout","time":280.0769609,"data":"astronaut  Lab+pos(0.1)  3 8.453141e+07       0.630           0.513\n"}
+,{"stream_name":"stdout","time":280.076969295,"data":"astronaut  Lab+pos(0.1)  4 6.582404e+07       0.560           0.769\n"}
+,{"stream_name":"stdout","time":280.076973308,"data":"astronaut  Lab+pos(0.1)  5 5.191377e+07       0.570           0.724\n"}
+,{"stream_name":"stdout","time":280.07697711,"data":"astronaut  Lab+pos(0.1)  6 3.913262e+07       0.592           0.666\n"}
+,{"stream_name":"stdout","time":280.076981565,"data":"astronaut  Lab+pos(0.1)  7 3.312544e+07       0.499           0.789\n"}
+,{"stream_name":"stdout","time":280.076985395,"data":"astronaut  Lab+pos(0.1)  8 2.945785e+07       0.496           0.843\n"}
+,{"stream_name":"stdout","time":280.076989493,"data":"astronaut  Lab+pos(0.5)  2 3.152977e+08       0.387           1.105\n"}
+,{"stream_name":"stdout","time":280.076993454,"data":"astronaut  Lab+pos(0.5)  3 1.626811e+08       0.519           0.725\n"}
+,{"stream_name":"stdout","time":280.076997309,"data":"astronaut  Lab+pos(0.5)  4 1.405784e+08       0.471           1.152\n"}
+,{"stream_name":"stdout","time":280.077001232,"data":"astronaut  Lab+pos(0.5)  5 1.219918e+08       0.436           1.123\n"}
+,{"stream_name":"stdout","time":280.077005057,"data":"astronaut  Lab+pos(0.5)  6 1.073653e+08       0.431           1.006\n"}
+,{"stream_name":"stdout","time":280.077008866,"data":"astronaut  Lab+pos(0.5)  7 9.046578e+07       0.412           1.000\n"}
+,{"stream_name":"stdout","time":280.077012746,"data":"astronaut  Lab+pos(0.5)  8 8.671617e+07       0.357           1.123\n"}
+,{"stream_name":"stdout","time":280.077017956,"data":"astronaut  Lab+pos(2.0)  2 1.443590e+09       0.318           1.342\n"}
+,{"stream_name":"stdout","time":280.077022088,"data":"astronaut  Lab+pos(2.0)  3 9.933059e+08       0.336           1.010\n"}
+,{"stream_name":"stdout","time":280.077025857,"data":"astronaut  Lab+pos(2.0)  4 6.994904e+08       0.376           0.946\n"}
+,{"stream_name":"stdout","time":280.077029743,"data":"astronaut  Lab+pos(2.0)  5 6.137517e+08       0.351           1.127\n"}
+,{"stream_name":"stdout","time":280.07703809,"data":"astronaut  Lab+pos(2.0)  6 5.491693e+08       0.346           1.156\n"}
+,{"stream_name":"stdout","time":280.077042249,"data":"astronaut  Lab+pos(2.0)  7 5.039641e+08       0.343           1.085\n"}
+,{"stream_name":"stdout","time":280.077046066,"data":"astronaut  Lab+pos(2.0)  8 4.539116e+08       0.316           1.130\n"}
+,{"stream_name":"stdout","time":280.077049904,"data":"   coffee           RGB  2 1.103332e+09       0.483           0.767\n"}
+,{"stream_name":"stdout","time":280.077053682,"data":"   coffee           RGB  3 5.244081e+08       0.534           0.610\n"}
+,{"stream_name":"stdout","time":280.07705775,"data":"   coffee           RGB  4 2.796429e+08       0.537           0.589\n"}
+,{"stream_name":"stdout","time":280.077061584,"data":"   coffee           RGB  5 2.061080e+08       0.495           0.634\n"}
+,{"stream_name":"stdout","time":280.077065433,"data":"   coffee           RGB  6 1.697174e+08       0.468           0.694\n"}
+,{"stream_name":"stdout","time":280.077069309,"data":"   coffee           RGB  7 1.261320e+08       0.472           0.663\n"}
+,{"stream_name":"stdout","time":280.077073131,"data":"   coffee           RGB  8 1.060901e+08       0.465           0.696\n"}
+,{"stream_name":"stdout","time":280.077076925,"data":"   coffee           Lab  2 1.208673e+08       0.532           0.648\n"}
+,{"stream_name":"stdout","time":280.077080726,"data":"   coffee           Lab  3 6.038513e+07       0.511           0.669\n"}
+,{"stream_name":"stdout","time":280.077084538,"data":"   coffee           Lab  4 3.877465e+07       0.469           0.723\n"}
+,{"stream_name":"stdout","time":280.077088627,"data":"   coffee           Lab  5 3.125103e+07       0.467           0.721\n"}
+,{"stream_name":"stdout","time":280.077092487,"data":"   coffee           Lab  6 2.447446e+07       0.455           0.706\n"}
+,{"stream_name":"stdout","time":280.077096327,"data":"   coffee           Lab  7 2.002933e+07       0.441           0.762\n"}
+,{"stream_name":"stdout","time":280.077100114,"data":"   coffee           Lab  8 1.774515e+07       0.419           0.814\n"}
+,{"stream_name":"stdout","time":280.077103907,"data":"   coffee  Lab+pos(0.1)  2 1.246743e+08       0.519           0.669\n"}
+,{"stream_name":"stdout","time":280.077107667,"data":"   coffee  Lab+pos(0.1)  3 6.418123e+07       0.492           0.705\n"}
+,{"stream_name":"stdout","time":280.077111653,"data":"   coffee  Lab+pos(0.1)  4 4.241838e+07       0.445           0.770\n"}
+,{"stream_name":"stdout","time":280.07711559,"data":"   coffee  Lab+pos(0.1)  5 3.483208e+07       0.438           0.771\n"}
+,{"stream_name":"stdout","time":280.077119911,"data":"   coffee  Lab+pos(0.1)  6 2.805313e+07       0.421           0.782\n"}
+,{"stream_name":"stdout","time":280.077124062,"data":"   coffee  Lab+pos(0.1)  7 2.350400e+07       0.408           0.840\n"}
+,{"stream_name":"stdout","time":280.077127904,"data":"   coffee  Lab+pos(0.1)  8 2.035069e+07       0.414           0.838\n"}
+,{"stream_name":"stdout","time":280.077131748,"data":"   coffee  Lab+pos(0.5)  2 2.158598e+08       0.387           0.961\n"}
+,{"stream_name":"stdout","time":280.077135527,"data":"   coffee  Lab+pos(0.5)  3 1.550405e+08       0.342           1.145\n"}
+,{"stream_name":"stdout","time":280.077139882,"data":"   coffee  Lab+pos(0.5)  4 1.218878e+08       0.339           1.148\n"}
+,{"stream_name":"stdout","time":280.077143759,"data":"   coffee  Lab+pos(0.5)  5 1.074874e+08       0.336           1.077\n"}
+,{"stream_name":"stdout","time":280.077147694,"data":"   coffee  Lab+pos(0.5)  6 8.670965e+07       0.371           0.899\n"}
+,{"stream_name":"stdout","time":280.077151897,"data":"   coffee  Lab+pos(0.5)  7 7.545314e+07       0.361           0.974\n"}
+,{"stream_name":"stdout","time":280.077158755,"data":"   coffee  Lab+pos(0.5)  8 6.831309e+07       0.339           1.017\n"}
+,{"stream_name":"stdout","time":280.077162637,"data":"   coffee  Lab+pos(2.0)  2 1.229257e+09       0.318           1.314\n"}
+,{"stream_name":"stdout","time":280.077166486,"data":"   coffee  Lab+pos(2.0)  3 8.268352e+08       0.332           1.013\n"}
+,{"stream_name":"stdout","time":280.077170577,"data":"   coffee  Lab+pos(2.0)  4 5.972722e+08       0.349           0.943\n"}
+,{"stream_name":"stdout","time":280.077174412,"data":"   coffee  Lab+pos(2.0)  5 5.061902e+08       0.335           0.997\n"}
+,{"stream_name":"stdout","time":280.077178207,"data":"   coffee  Lab+pos(2.0)  6 4.554621e+08       0.308           1.132\n"}
+,{"stream_name":"stdout","time":280.077182022,"data":"   coffee  Lab+pos(2.0)  7 4.062768e+08       0.293           1.169\n"}
+,{"stream_name":"stdout","time":280.077186106,"data":"   coffee  Lab+pos(2.0)  8 3.439156e+08       0.322           0.978\n"}
+,{"stream_name":"stdout","time":280.077189906,"data":"table   -\u003e task3b_model_selection.csv\n"}
+,{"stream_name":"stdout","time":280.077194154,"data":"\n"}
+,{"stream_name":"stdout","time":280.077198032,"data":"--- task3b_chosen_k ---\n"}
+,{"stream_name":"stdout","time":280.077201686,"data":"    image feature space  elbow k  best silhouette k  best DB k\n"}
+,{"stream_name":"stdout","time":280.077206147,"data":"astronaut           RGB        3                  2          2\n"}
+,{"stream_name":"stdout","time":280.077209958,"data":"astronaut           Lab        3                  3          3\n"}
+,{"stream_name":"stdout","time":280.077213744,"data":"astronaut  Lab+pos(0.1)        3                  3          3\n"}
+,{"stream_name":"stdout","time":280.077217791,"data":"astronaut  Lab+pos(0.5)        3                  3          3\n"}
+,{"stream_name":"stdout","time":280.077221609,"data":"astronaut  Lab+pos(2.0)        4                  4          4\n"}
+,{"stream_name":"stdout","time":280.077225508,"data":"   coffee           RGB        4                  4          4\n"}
+,{"stream_name":"stdout","time":280.077229337,"data":"   coffee           Lab        4                  2          2\n"}
+,{"stream_name":"stdout","time":280.077233139,"data":"   coffee  Lab+pos(0.1)        4                  2          2\n"}
+,{"stream_name":"stdout","time":280.077236788,"data":"   coffee  Lab+pos(0.5)        4                  2          6\n"}
+,{"stream_name":"stdout","time":280.077240755,"data":"   coffee  Lab+pos(2.0)        4                  4          4\n"}
+,{"stream_name":"stdout","time":280.077244636,"data":"table   -\u003e task3b_chosen_k.csv\n"}
+,{"stream_name":"stdout","time":297.257324785,"data":"figure  -\u003e task3b_segmentations.png\n"}
+,{"stream_name":"stdout","time":298.601591111,"data":"tuned spatial weight lambda (seeds 0-4, noise 12): 0.1\n"}
+,{"stream_name":"stdout","time":302.46170271,"data":"\n"}
+,{"stream_name":"stdout","time":302.461744839,"data":"--- task3c_synthetic ---\n"}
+,{"stream_name":"stdout","time":302.461750399,"data":" noise feature space  mean_IoU    ARI\n"}
+,{"stream_name":"stdout","time":302.461754227,"data":"    12           RGB    0.9314 0.9142\n"}
+,{"stream_name":"stdout","time":302.461758169,"data":"    12           Lab    0.9265 0.9162\n"}
+,{"stream_name":"stdout","time":302.461761569,"data":"    12  Lab+pos(0.1)    0.7938 0.8024\n"}
+,{"stream_name":"stdout","time":302.461764803,"data":"    25           RGB    0.9164 0.8859\n"}
+,{"stream_name":"stdout","time":302.461768325,"data":"    25           Lab    0.6147 0.5318\n"}
+,{"stream_name":"stdout","time":302.461791389,"data":"    25  Lab+pos(0.1)    0.6166 0.5347\n"}
+,{"stream_name":"stdout","time":302.461795424,"data":"    40           RGB    0.5364 0.3510\n"}
+,{"stream_name":"stdout","time":302.461799079,"data":"    40           Lab    0.3653 0.2692\n"}
+,{"stream_name":"stdout","time":302.461802366,"data":"    40  Lab+pos(0.1)    0.4230 0.2884\n"}
+,{"stream_name":"stdout","time":302.461805835,"data":"table   -\u003e task3c_synthetic.csv\n"}
+,{"stream_name":"stdout","time":302.461809686,"data":"unequal regions (small covers 9.8%): Hungarian IoU 0.365, ARI 0.028\n"}
+,{"stream_name":"stdout","time":302.461813587,"data":"illumination gradient: Hungarian IoU 0.730, ARI 0.555\n"}
+,{"stream_name":"stdout","time":302.955828959,"data":"figure  -\u003e task3c_failures.png\n"}
+,{"stream_name":"stdout","time":303.613388291,"data":"synth_color: ARI 0.141 (unconnected reference 0.412), mine 0.14s vs skimage 0.03s\n"}
+,{"stream_name":"stdout","time":305.828671809,"data":"astronaut: ARI 0.431 (unconnected reference 0.525), mine 1.33s vs skimage 0.39s\n"}
+,{"stream_name":"stdout","time":305.828709143,"data":"\n"}
+,{"stream_name":"stdout","time":305.828714415,"data":"--- task4a_slic_compare ---\n"}
+,{"stream_name":"stdout","time":305.82871815,"data":"      image  centres (mine)  superpixels (skimage)  ARI (connected)  ARI (skimage unconnected)  time mine (s)  time skimage (s)\n"}
+,{"stream_name":"stdout","time":305.828722277,"data":"synth_color             100                     26           0.1405                     0.4123         0.1447            0.0279\n"}
+,{"stream_name":"stdout","time":305.828726317,"data":"  astronaut             100                     56           0.4315                     0.5250         1.3304            0.3864\n"}
+,{"stream_name":"stdout","time":305.828730308,"data":"table   -\u003e task4a_slic_compare.csv\n"}
+,{"stream_name":"stdout","time":306.917952096,"data":"figure  -\u003e task4a_slic_compare.png\n"}
+,{"stream_name":"stdout","time":307.780022671,"data":"\n"}
+,{"stream_name":"stdout","time":307.780061188,"data":"--- task4b_slic_sweep ---\n"}
+,{"stream_name":"stdout","time":307.780066826,"data":"  K  m  superpixels  boundary_recall    ASA  compactness  time_s\n"}
+,{"stream_name":"stdout","time":307.780071635,"data":" 50  1            1           0.0000 0.5872  205887.4161  0.0276\n"}
+,{"stream_name":"stdout","time":307.780075492,"data":" 50 10            1           0.0000 0.5872  205887.4161  0.0261\n"}
+,{"stream_name":"stdout","time":307.780079185,"data":" 50 30           24           0.7592 0.8307       0.7348  0.0237\n"}
+,{"stream_name":"stdout","time":307.780083154,"data":"100  1            1           0.0000 0.5872  205887.4161  0.0300\n"}
+,{"stream_name":"stdout","time":307.780087686,"data":"100 10            1           0.0000 0.5872  205887.4161  0.0293\n"}
+,{"stream_name":"stdout","time":307.780091536,"data":"100 30           57           0.8946 0.9066       0.7126  0.0270\n"}
+,{"stream_name":"stdout","time":307.780095047,"data":"200  1            1           0.0000 0.5872  205887.4161  0.0313\n"}
+,{"stream_name":"stdout","time":307.780098595,"data":"200 10            1           0.0000 0.5872  205887.4161  0.0314\n"}
+,{"stream_name":"stdout","time":307.780102548,"data":"200 30          143           0.9842 0.9543       0.8095  0.0280\n"}
+,{"stream_name":"stdout","time":307.780106178,"data":"400  1            1           0.0000 0.5872  205887.4161  0.0331\n"}
+,{"stream_name":"stdout","time":307.780108951,"data":"400 10           13           0.2970 0.6059       0.3630  0.0334\n"}
+,{"stream_name":"stdout","time":307.780111592,"data":"400 30          329           0.9895 0.9705       0.9427  0.0303\n"}
+,{"stream_name":"stdout","time":307.780130218,"data":"table   -\u003e task4b_slic_sweep.csv\n"}
+,{"stream_name":"stdout","time":310.229619925,"data":"tuned Mean Shift quantile (seeds 0-4): 0.1\n"}
+,{"stream_name":"stdout","time":310.929009759,"data":"\n"}
+,{"stream_name":"stdout","time":310.929050745,"data":"--- task4b_meanshift ---\n"}
+,{"stream_name":"stdout","time":310.929057108,"data":"        quantile  bandwidth  modes    ARI  time_s\n"}
+,{"stream_name":"stdout","time":310.929062098,"data":"             0.1    11.4593      9 0.9618  0.2770\n"}
+,{"stream_name":"stdout","time":310.929066833,"data":"             0.2    25.8601      5 0.9565  0.0941\n"}
+,{"stream_name":"stdout","time":310.929071789,"data":"             0.3    32.1930      5 0.9588  0.0821\n"}
+,{"stream_name":"stdout","time":310.929076752,"data":" cv2 sp=5, sr=15        NaN      5 0.9997  0.0317\n"}
+,{"stream_name":"stdout","time":310.929082268,"data":" cv2 sp=5, sr=30        NaN      5 1.0000  0.0260\n"}
+,{"stream_name":"stdout","time":310.929087245,"data":" cv2 sp=5, sr=45        NaN      5 1.0000  0.0212\n"}
+,{"stream_name":"stdout","time":310.929092305,"data":"cv2 sp=15, sr=15        NaN      5 0.9998  0.1268\n"}
+,{"stream_name":"stdout","time":310.929097026,"data":"cv2 sp=15, sr=30        NaN      5 1.0000  0.1056\n"}
+,{"stream_name":"stdout","time":310.929101785,"data":"cv2 sp=15, sr=45        NaN      5 1.0000  0.0717\n"}
+,{"stream_name":"stdout","time":310.929106479,"data":"table   -\u003e task4b_meanshift.csv\n"}
+,{"stream_name":"stderr","time":311.873655559,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":311.874373904,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":311.874408621,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":311.874418768,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":311.874425157,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":311.874431186,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":311.874436686,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":311.874441706,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":311.874454992,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":311.874460097,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":311.874465365,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":311.874470718,"data":"Exception encountered at \"In [13]\":\n"}
+,{"stream_name":"stderr","time":311.874475899,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":311.874480817,"data":"AttributeError                            Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":311.874485738,"data":"/tmp/ipykernel_16/140948782.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":311.874490731,"data":"     93 t4b_ms = pd.DataFrame(rows)\n"}
+,{"stream_name":"stderr","time":311.874512012,"data":"     94 savetable(t4b_ms.round(4), \"task4b_meanshift\")\n"}
+,{"stream_name":"stderr","time":311.874516124,"data":"---\u003e 95 sub = t4b_ms[t4b_ms.quantile.isin([0.1, 0.2, 0.3])]\n"}
+,{"stream_name":"stderr","time":311.874518718,"data":"     96 for q in (0.1, 0.2, 0.3):\n"}
+,{"stream_name":"stderr","time":311.874521126,"data":"     97     r = sub[sub.quantile == q].iloc[0]\n"}
+,{"stream_name":"stderr","time":311.874523825,"data":"\n"}
+,{"stream_name":"stderr","time":311.874526246,"data":"AttributeError: 'function' object has no attribute 'isin'\n"}
+,{"stream_name":"stderr","time":311.874529375,"data":"\n"}
+,{"stream_name":"stderr","time":314.794186123,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":314.794225282,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":314.994096129,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":314.994127999,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":315.927936934,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":316.045947016,"data":"[NbConvertApp] Writing 119098 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":319.315252512,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":320.425976635,"data":"[NbConvertApp] Writing 717673 bytes to __results__.html\n"}
+]

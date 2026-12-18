@@ -1,0 +1,3 @@
+init,n_seeds,mean_inertia,std_inertia,fraction_at_best
+random,20,10490305.04,365726.7,0.2
+kmeans++,20,10269759.44,318322.51,0.4

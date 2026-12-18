@@ -1,0 +1,3 @@
+image,centres (mine),superpixels (skimage),ARI (connected),ARI (skimage unconnected),time mine (s),time skimage (s)
+synth_color,100,26,0.1405,0.4123,0.1506,0.0266
+astronaut,100,56,0.4315,0.525,1.2816,0.3657

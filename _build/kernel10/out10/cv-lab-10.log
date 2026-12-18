@@ -1,0 +1,63 @@
+[{"stream_name":"stderr","time":9.071691127,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.071744264,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.071750189,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.071753589,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.862239017,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.862273266999999,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.862279689,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.86228487,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":15.447217055,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":15.447253742000001,"data":"I0000 00:00:1796745028.664271      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":15.650293903,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":15.650326637,"data":"I0000 00:00:1796745028.664271      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":15.650333116,"data":"\n"}
+,{"stream_name":"stderr","time":15.650338012,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":15.650343178,"data":"I0000 00:00:1796745028.664271      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":29.687959906,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":29.688001213,"data":"I0000 00:00:1796745044.075163      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":29.901255397,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":29.901279618,"data":"I0000 00:00:1796745044.075163      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":29.901283842,"data":"\n"}
+,{"stream_name":"stderr","time":29.901287025,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":29.901290798,"data":"I0000 00:00:1796745044.075163      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":33.404970619,"data":"TensorFlow 2.21.0 | OpenCV 4.14.0 | output: /content/MuhammadFezan_Fall-23-BSCS-466_Lab10_outputs\n"}
+,{"stream_name":"stdout","time":33.576307834,"data":"baselines on validation: predict 1.0 -\u003e MSE 0.1582, predict mean -\u003e MSE 0.1580\n"}
+,{"stream_name":"stderr","time":36.301564911,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":36.302580893,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":36.304661413,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":36.304692776,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":36.304699232,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":36.304704736,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":36.304709663,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":36.304714545,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":36.304719392,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":36.304724273,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":36.30472942,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":36.30473442,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":36.304739452,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":36.304744466,"data":"ValueError                                Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":36.304749549,"data":"/tmp/ipykernel_16/4018747620.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":36.304755115,"data":"     92 rng_chk = np.random.default_rng(3)\n"}
+,{"stream_name":"stderr","time":36.304759926,"data":"     93 for key, arr in p_chk.items():\n"}
+,{"stream_name":"stderr","time":36.304765015,"data":"---\u003e 94     ana_full = backward(X_chk, y_chk[:, None], p_chk, *forward(X_chk, p_chk))\n"}
+,{"stream_name":"stderr","time":36.304770172,"data":"     95     for _ in range(10):\n"}
+,{"stream_name":"stderr","time":36.304774731,"data":"     96         flat = arr.ravel()\n"}
+,{"stream_name":"stderr","time":36.304778883,"data":"\n"}
+,{"stream_name":"stderr","time":36.304808508,"data":"/tmp/ipykernel_16/4018747620.py in backward(X, y, p, H, y_hat, k)\n"}
+,{"stream_name":"stderr","time":36.304813335,"data":"     26     (None = full BPTT).  Returns gradients with the same shapes as p.\"\"\"\n"}
+,{"stream_name":"stderr","time":36.304818003,"data":"     27     n, T, _ = X.shape\n"}
+,{"stream_name":"stderr","time":36.304822273,"data":"---\u003e 28     dy = (y_hat - y) / n                        # dL/dy_hat, shape (n, 1)\n"}
+,{"stream_name":"stderr","time":36.304826953,"data":"     29     g = {key: np.zeros_like(v) for key, v in p.items()}\n"}
+,{"stream_name":"stderr","time":36.30483124,"data":"     30     g['Why'] = H[:, T].T @ dy                   # (h, 1)\n"}
+,{"stream_name":"stderr","time":36.30484153,"data":"\n"}
+,{"stream_name":"stderr","time":36.304845785,"data":"ValueError: operands could not be broadcast together with shapes (8,21,32) (8,1) \n"}
+,{"stream_name":"stderr","time":36.304850158,"data":"\n"}
+,{"stream_name":"stderr","time":39.350971843,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":39.351009354,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":39.533359248,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":39.533404455,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":40.44301937,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":40.558636705,"data":"[NbConvertApp] Writing 107559 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":44.017262662,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":45.151181188,"data":"[NbConvertApp] Writing 725762 bytes to __results__.html\n"}
+]
