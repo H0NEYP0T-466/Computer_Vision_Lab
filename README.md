@@ -159,6 +159,7 @@ With Python 3.11 and sample images from scikit-image, these scripts stopped at t
 Computer_Vision_Lab/
 ├── LAB 1 … LAB 14/          Reports, available manuals, scripts, notebooks and outputs
 ├── Assignment 1 … Assignment 4/  Notebooks, reports and output archives
+├── OEL/                     Open-ended lab: HOG+SVM vs CNN vs VGG16 classifier report, notebook and outputs
 ├── CV_Lab_Outline.docx      Course outline
 ├── _build/                  Generation scripts, Kaggle metadata, logs and run artifacts
 ├── docs/images/             Figures from the output ZIPs
