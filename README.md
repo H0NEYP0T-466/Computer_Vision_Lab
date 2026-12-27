@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="Computer Vision Lab — from pixels and filters to image understanding">
+</p>
+
 # 👁️ Computer_Vision_Lab
 
 <p align="center">
