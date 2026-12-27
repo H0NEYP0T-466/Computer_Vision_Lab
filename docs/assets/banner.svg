@@ -1,13 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Computer Vision Lab</title><desc id="desc">Three panels show a synthetic input scene, extracted edges and segmented objects, representing computer vision lab work from pixels to predictions.</desc>
-<defs><linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#171e34"/><stop offset="1" stop-color="#1a3543"/></linearGradient><pattern id="pixels" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 0h12v12H0z" fill="none" stroke="#b9d5e8" stroke-opacity=".18" stroke-width=".8"/></pattern></defs>
-<rect x="1" y="1" width="1198" height="298" rx="22" fill="url(#bg)" stroke="#4e7183"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="420" viewBox="0 0 1440 420" role="img" aria-labelledby="title desc">
+<title id="title">Computer Vision Lab · From image to explanation</title><desc id="desc">Four illustrated frames of a synthetic city scene compare the original image, Canny-style edges, object segmentation, and a conceptual Grad-CAM overlay. This is an illustration of the repository's lab topics, not a measured model output.</desc>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#2e688a"/><stop offset="1" stop-color="#aac6cd"/></linearGradient>
+  <radialGradient id="attention"><stop stop-color="#ffdc45" stop-opacity=".95"/><stop offset=".32" stop-color="#ff5f20" stop-opacity=".8"/><stop offset=".68" stop-color="#ef3049" stop-opacity=".45"/><stop offset="1" stop-color="#8775e4" stop-opacity="0"/></radialGradient>
+  <pattern id="sensorGrid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" stroke="#b9d0d6" stroke-opacity=".25" fill="none"/></pattern>
+  <g id="car"><path d="M48 142q5-28 25-36l16-25q8-10 20-10h53q13 0 23 9l27 26 18 8q9 4 11 17v18H48Z" fill="#d68b45" stroke="#573b34" stroke-width="1.6"/><path d="M87 104l13-21q4-5 12-5h49q9 0 15 8l18 18Z" fill="#537e90"/><path d="M132 79v25" stroke="#233f50" stroke-width="4"/><path d="M59 133h17v8H59zM216 122h16v8h-16z" fill="#fff0aa"/><circle cx="88" cy="149" r="15" fill="#182631" stroke="#4e626a" stroke-width="3"/><circle cx="196" cy="149" r="15" fill="#182631" stroke="#4e626a" stroke-width="3"/><g fill="#b3c6c9"><circle cx="88" cy="149" r="6"/><circle cx="196" cy="149" r="6"/></g><path d="M136 109v27M147 114h18" stroke="#8b4e32" stroke-width="2" stroke-linecap="round"/></g>
+  <g id="person"><circle cx="263" cy="56" r="8" fill="#b88265"/><path d="M255 69q8-6 16 0l6 31-12 1-6-13-8 11-5-4Z" fill="#763d63"/><path d="m258 100-2 26-7 18m17-44 7 27 4 17" fill="none" stroke="#263545" stroke-width="7" stroke-linecap="round"/></g>
+  <g id="scene"><rect width="290" height="180" fill="url(#sky)"/><path d="M0 75h29V23h27v52H75V11h50v70h27V34h40v40h25V18h46v67h27v45H0Z" fill="#506a79"/><path d="M80 20h12v12H80zm20 0h12v12h-12zm-20 21h12v12H80zm20 0h12v12h-12zm62 0h10v12h-10zm15 0h10v12h-10zm46-12h13v12h-13zm18 0h13v12h-13zm-18 21h13v12h-13zm18 0h13v12h-13z" fill="#b4cbd1" opacity=".55"/><path d="M0 114h290v66H0z" fill="#4f5657"/><path d="M0 119h290" stroke="#bbcabd" stroke-width="5"/><path d="M0 169h290" stroke="#cabe9d" stroke-width="3" stroke-dasharray="28 17"/><use href="#car"/><use href="#person"/></g>
+</defs>
+<rect width="1440" height="420" rx="16" fill="#10171b"/>
+<!-- A contact print as if laid out on a vision research bench -->
+<rect x="18" y="18" width="1404" height="384" rx="11" fill="#151f24" stroke="#586b6d" stroke-width="1"/>
 <g font-family="system-ui,Arial,sans-serif">
-<text x="48" y="60" fill="#76dfd9" font-size="17" font-weight="700" letter-spacing="4">LAB NOTEBOOKS  /  EXPERIMENTS</text>
-<text x="45" y="125" font-size="56" font-weight="760" letter-spacing="-2" fill="#f4f7ff">Computer Vision</text><text x="47" y="187" font-size="67" font-weight="760" letter-spacing="-2" fill="#75e1d5">Lab</text>
-<text x="51" y="232" font-size="22" fill="#b8d0dd">From pixels and filters to image understanding.</text>
-<g transform="translate(620 62)"><rect width="161" height="177" rx="12" fill="#132631" stroke="#52788b" stroke-width="1.5"/><rect x="12" y="12" width="137" height="126" rx="5" fill="#385467"/><path d="M12 110 53 64l23 30 26-37 47 56v25H12Z" fill="#779fa0"/><circle cx="113" cy="37" r="17" fill="#f8d698"/><path d="M63 115v-26h25v26z" fill="#f09972"/><rect x="12" y="12" width="137" height="126" rx="5" fill="url(#pixels)"/><text x="80" y="162" text-anchor="middle" fill="#cadae7" font-size="15" font-weight="700">INPUT</text></g>
-<g transform="translate(801 62)"><rect width="161" height="177" rx="12" fill="#132631" stroke="#52788b" stroke-width="1.5"/><rect x="12" y="12" width="137" height="126" rx="5" fill="#08121e"/><g fill="none" stroke="#8ee8df" stroke-width="1.7"><path d="M12 110 53 64l23 30 26-37 47 56"/><circle cx="113" cy="37" r="17"/><path d="M63 115v-26h25v26z"/></g><g stroke="#aac0d5" stroke-opacity=".5" stroke-dasharray="2 5"><path d="M35 22v95m40-95v95m40-95v95M18 50h125M18 83h125"/></g><text x="80" y="162" text-anchor="middle" fill="#cadae7" font-size="15" font-weight="700">EDGES</text></g>
-<g transform="translate(982 62)"><rect width="161" height="177" rx="12" fill="#132631" stroke="#52788b" stroke-width="1.5"/><rect x="12" y="12" width="137" height="126" rx="5" fill="#355367"/><circle cx="113" cy="37" r="17" fill="#e8b959"/><path d="M12 110 53 64l23 30 26-37 47 56v25H12Z" fill="#4eb39d" stroke="#9cf2d0" stroke-width="1.4"/><path d="M63 115V89h25v26z" fill="#b177cb" stroke="#f4b7f2" stroke-width="1.5"/><rect x="98" y="20" width="34" height="34" fill="none" stroke="#ffe49a"/><rect x="60" y="86" width="31" height="32" fill="none" stroke="#f6cbff"/><text x="80" y="162" text-anchor="middle" fill="#cadae7" font-size="15" font-weight="700">SEGMENTS</text></g>
-<path d="M783 128h16m-5-5 5 5-5 5m169-5h16m-5-5 5 5-5 5" stroke="#85e0cf" stroke-width="2.3" stroke-linejoin="round" fill="none"/>
-</g></svg>
+  <text x="52" y="64" fill="#f0eee4" font-weight="850" font-size="43" letter-spacing="-1.9">COMPUTER VISION LAB</text>
+  <text x="53" y="93" font-size="18" fill="#84b9be" font-weight="650" letter-spacing="1.6">14 LABS  /  4 ASSIGNMENTS  /  EXPERIMENT NOTEBOOKS</text>
+  <g transform="translate(1030 36)" text-anchor="end"><text x="356" y="18" font-size="14" fill="#70b5c0" font-weight="700">FROM PIXELS TO EXPLANATION</text><text x="356" y="47" font-size="17" fill="#f0eee4">Drawn illustration of lab techniques</text></g>
+</g>
+<!-- Frame one: RGB -->
+<g transform="translate(45 116)" font-family="system-ui,Arial,sans-serif">
+  <rect x="-6" y="-6" width="306" height="223" rx="4" fill="#e8e7d8"/>
+  <use href="#scene"/>
+  <rect y="0" width="290" height="180" fill="url(#sensorGrid)" opacity=".6"/>
+  <path d="M5 17V5h12m256 0h12v12M5 163v12h12m256 0h12v-12" stroke="#f8f3da" stroke-width="2" fill="none"/>
+  <text x="0" y="205" fill="#283c43" font-size="17" font-weight="850">01 ORIGINAL</text><text x="290" y="205" fill="#587477" font-size="13" text-anchor="end">RGB</text>
+</g>
+<!-- Frame two: same scene contours, manually drawn -->
+<g transform="translate(397 116)" font-family="system-ui,Arial,sans-serif">
+  <rect x="-6" y="-6" width="306" height="223" rx="4" fill="#dce6dd"/>
+  <rect width="290" height="180" fill="#091218"/>
+  <g fill="none" stroke="#d0eee2" stroke-width="1.4" stroke-linejoin="round"><path d="M0 75h29V23h27v52H75V11h50v70h27V34h40v40h25V18h46v67h27"/><path d="M0 114h290M0 119h290M0 169h290" stroke-dasharray="13 6"/><path d="M48 149v-7q5-28 25-36l16-25q8-10 20-10h53q13 0 23 9l27 26 18 8q9 4 11 17v18H48ZM87 104l13-21q4-5 12-5h49q9 0 15 8l18 18Z"/><circle cx="88" cy="149" r="15"/><circle cx="196" cy="149" r="15"/><path d="M136 109v27M147 114h18"/><circle cx="263" cy="56" r="8"/><path d="M255 69q8-6 16 0l6 31-12 1-6-13-8 11-5-4zM258 100l-2 26-7 18m17-44 7 27 4 17"/></g>
+  <g stroke="#74b5b7" opacity=".5" stroke-dasharray="2 7"><path d="M36 23h12m35 6h30m45 20h18m44-20h33M34 60h17m35-5h26m115-4h27"/></g>
+  <text x="0" y="205" fill="#283c43" font-size="17" font-weight="850">02 EDGE DETECTION</text><text x="290" y="205" fill="#587477" font-size="13" text-anchor="end">CANNY</text>
+</g>
+<!-- Frame three: masks and boxes -->
+<g transform="translate(749 116)" font-family="system-ui,Arial,sans-serif">
+  <rect x="-6" y="-6" width="306" height="223" rx="4" fill="#e8e7d8"/>
+  <use href="#scene" opacity=".55"/>
+  <path d="M48 149v-7q5-28 25-36l16-25q8-10 20-10h53q13 0 23 9l27 26 18 8q9 4 11 17v18H48Z" fill="#31d2a6" fill-opacity=".66" stroke="#b9ffe3" stroke-width="2"/>
+  <path d="M255 69q8-6 16 0l6 31-12 1-6-13-8 11-5-4ZM255 100l-2 26-7 18h7l7-18 2-14 7 16 4 16h7l-4-18-7-26Z" fill="#e98ce1" fill-opacity=".85" stroke="#ffd5ff" stroke-width="1.8"/>
+  <rect x="44" y="66" width="201" height="99" fill="none" stroke="#6bffd2" stroke-width="2" stroke-dasharray="5 3"/>
+  <rect x="239" y="45" width="45" height="102" fill="none" stroke="#ffb4fa" stroke-width="2"/>
+  <rect x="44" y="50" width="55" height="16" fill="#a7f8d5"/><text x="50" y="62" fill="#133531" font-size="10" font-weight="800">VEHICLE</text>
+  <rect x="232" y="29" width="52" height="16" fill="#ffc8f3"/><text x="237" y="41" fill="#482642" font-size="10" font-weight="800">PERSON</text>
+  <text x="0" y="205" fill="#283c43" font-size="17" font-weight="850">03 SEGMENTATION</text><text x="290" y="205" fill="#587477" font-size="13" text-anchor="end">MASKS</text>
+</g>
+<!-- Frame four: conceptual attention overlay -->
+<g transform="translate(1101 116)" font-family="system-ui,Arial,sans-serif">
+  <rect x="-6" y="-6" width="306" height="223" rx="4" fill="#dce6dd"/>
+  <use href="#scene" opacity=".85"/>
+  <rect width="290" height="180" fill="#323675" opacity=".4"/>
+  <ellipse cx="151" cy="114" rx="99" ry="57" fill="url(#attention)"/>
+  <ellipse cx="178" cy="110" rx="69" ry="42" fill="url(#attention)"/>
+  <rect width="290" height="180" fill="url(#sensorGrid)"/>
+  <path d="M150 86v56m-28-28h56" stroke="#fff7c4" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <text x="0" y="205" fill="#283c43" font-size="17" font-weight="850">04 EXPLAINABILITY</text><text x="290" y="205" fill="#587477" font-size="13" text-anchor="end">GRAD-CAM</text>
+</g>
+<g fill="#7fadad" font-family="ui-monospace,Consolas,monospace" font-size="13"><text x="47" y="366">IMAGE REPRESENTATION</text><text x="397" y="366">FILTERS &amp; GRADIENTS</text><text x="749" y="366">DETECTION &amp; MASKS</text><text x="1101" y="366">ATTENTION MAPS</text></g>
+<path d="M44 381h1350" stroke="#50656a" stroke-width="1" stroke-dasharray="3 6"/>
+<g stroke="#9dc9c4" stroke-width="2" fill="none"><path d="M350 204h39m-8-8 8 8-8 8M702 204h39m-8-8 8 8-8 8M1054 204h39m-8-8 8 8-8 8"/></g>
+</svg>
