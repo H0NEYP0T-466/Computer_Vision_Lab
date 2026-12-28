@@ -1,51 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Computer Vision Lab</title><desc id="desc">A large optical lens reveals a sculpted city silhouette with a faint cyan segmentation contour, evoking the laboratory's image-understanding experiments.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 300" role="img">
+<title>Computer Vision Lab</title><desc>Lab 7, denoising an illustrative handwritten seven with an autoencoder.</desc>
 <defs>
-<linearGradient id="noir" x2="1" y2=".7"><stop stop-color="#0a1721"/><stop offset=".64" stop-color="#132830"/><stop offset="1" stop-color="#24474a"/></linearGradient>
-<radialGradient id="glow"><stop stop-color="#5ee3d4" stop-opacity=".3"/><stop offset="1" stop-color="#5ee3d4" stop-opacity="0"/></radialGradient>
-<linearGradient id="ring" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#385a61"/><stop offset=".2" stop-color="#c4e6db"/><stop offset=".4" stop-color="#21414b"/><stop offset=".72" stop-color="#102a34"/><stop offset=".9" stop-color="#518f8f"/><stop offset="1" stop-color="#172d38"/></linearGradient>
-<radialGradient id="glass" cx=".32" cy=".28" r=".83"><stop stop-color="#67b6ba"/><stop offset=".27" stop-color="#355d74"/><stop offset=".62" stop-color="#182c47"/><stop offset="1" stop-color="#08161d"/></radialGradient>
-<linearGradient id="road"><stop stop-color="#a2cdc0"/><stop offset="1" stop-color="#1d4c55"/></linearGradient>
-<radialGradient id="flare"><stop stop-color="#fbffe0"/><stop offset=".18" stop-color="#b2fff0" stop-opacity=".9"/><stop offset="1" stop-color="#6bf2e6" stop-opacity="0"/></radialGradient>
-<clipPath id="inner"><circle cx="914" cy="151" r="100"/></clipPath>
-<pattern id="grain" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M1 1h1v1H1z" fill="#d6f6e1" opacity=".07"/></pattern>
-</defs>
-<rect width="1200" height="300" rx="20" fill="url(#noir)"/>
-<ellipse cx="911" cy="161" rx="291" ry="173" fill="url(#glow)"/>
-<g opacity=".25" fill="none" stroke="#87d8cb" stroke-width="1.2"><path d="M590 29q212-78 453 38t157 195"/><path d="M624 12q190 18 402 122t171 144"/><path d="M636 292q124-131 312-160t251-98"/></g>
-<!-- Optical instrument and its image, all in one cohesive motif -->
-<circle cx="914" cy="154" r="145" fill="#08161c" opacity=".65"/><circle cx="914" cy="151" r="139" fill="url(#ring)" stroke="#75b3b2" stroke-width="2"/>
-<circle cx="914" cy="151" r="124" fill="#0a222c" stroke="#203e45" stroke-width="9"/>
-<circle cx="914" cy="151" r="116" fill="#3b686e" stroke="#bfded2" stroke-opacity=".52" stroke-width="1.3"/>
-<circle cx="914" cy="151" r="111" fill="#10202c" stroke="#0a141e" stroke-width="7"/>
-<g fill="#46817d" stroke="#122e39" stroke-width="1.5" opacity=".87">
-<path d="M914 41A110 110 0 0 1 1007 93L971 126 921 91Z"/>
-<path d="M1010 96A110 110 0 0 1 1014 202L956 191 969 140Z"/>
-<path d="M1010 207A110 110 0 0 1 918 262L896 206 947 192Z"/>
-<path d="M912 262A110 110 0 0 1 821 216L851 171 897 207Z"/>
-<path d="M818 212A110 110 0 0 1 815 105L868 113 856 166Z"/>
-<path d="M819 100A110 110 0 0 1 910 41L923 95 871 111Z"/>
-</g>
-<circle cx="914" cy="151" r="103" fill="url(#glass)" stroke="#7bbbb5" stroke-width="1.4"/>
-<g clip-path="url(#inner)">
-<path d="M797 163h25v-40h19v40h15v-80h32v80h18v-57h31v57h15v-95h36v95h36v69H797Z" fill="#1a3d4d" opacity=".9"/>
-<g fill="#b5e2d7" opacity=".32"><path d="M863 102h7v10h-7zm13 0h7v10h-7zm-13 16h7v10h-7zm13 0h7v10h-7zm-13 16h7v10h-7zm13 0h7v10h-7zm77-43h8v11h-8zm14 0h8v11h-8zm-14 16h8v11h-8zm14 0h8v11h-8zm-14 16h8v11h-8zm14 0h8v11h-8z"/></g>
-<path d="M799 182h226v84H799Z" fill="url(#road)" opacity=".85"/><path d="M805 201h218m-210 37h208" stroke="#d4eee0" stroke-opacity=".6" stroke-width="2" stroke-dasharray="13 10"/>
-<path d="M838 206q0-16 15-21l20-27q7-8 17-8h39q15 0 23 10l22 25 16 4q13 3 14 17v12H838Z" fill="#64d6b5" fill-opacity=".67" stroke="#b1ffe1" stroke-width="2"/>
-<path d="M870 184l17-24q4-4 9-4h31q8 0 15 8l16 20Z" fill="#1b5864" stroke="#9cecd4" stroke-width="1.2"/>
-<circle cx="870" cy="217" r="13" fill="#173a49" stroke="#abf8d9" stroke-width="2"/><circle cx="970" cy="217" r="13" fill="#173a49" stroke="#abf8d9" stroke-width="2"/>
-<g fill="#d0f8e7"><circle cx="870" cy="217" r="4"/><circle cx="970" cy="217" r="4"/></g>
-<g fill="#adf3d2" opacity=".17"><rect x="852" y="148" width="16" height="16"/><rect x="873" y="164" width="16" height="16"/><rect x="961" y="185" width="16" height="16"/><rect x="942" y="150" width="16" height="16"/></g>
-<path d="M820 107q30-44 101-47" fill="none" stroke="#ccfff2" stroke-linecap="round" stroke-width="5" opacity=".32"/>
-</g>
-<circle cx="914" cy="151" r="100" fill="none" stroke="#c5fff1" stroke-opacity=".5" stroke-width="2"/>
-<path d="M806 72a130 130 0 0 1 167-14" stroke="#e0faff" stroke-opacity=".4" stroke-width="4" stroke-linecap="round" fill="none"/>
-<g fill="url(#flare)"><circle cx="833" cy="61" r="25"/><circle cx="1011" cy="210" r="24"/><circle cx="1056" cy="101" r="11"/></g>
-<g fill="#81e9d5"><path d="M833 49v24m-12-12h24M1011 198v24m-12-12h24" stroke="#e1fff5" stroke-width="1.4" fill="none"/></g>
-<rect width="1200" height="300" rx="20" fill="url(#grain)"/>
-<g font-family="system-ui,Arial,sans-serif">
-<text x="55" y="125" font-size="61" font-weight="800" letter-spacing="-2.6" fill="#f1f7f1">Computer Vision</text>
-<text x="55" y="188" font-size="78" font-weight="850" letter-spacing="-3" fill="#77e1cb">Lab</text>
-<text x="59" y="236" font-size="24" fill="#c7ded8">See the world in pixels.</text>
-</g>
-</svg>
+<path id="seven" stroke="white" stroke-width="18" stroke-linecap="round" fill="none" d="M42 47Q97 42 152 32Q94 111 87 161M65 99l64-7"/>
+<pattern id="noise" width="61" height="73" patternUnits="userSpaceOnUse">
+<path fill="#a2aeae" d="M12 5h9v9h-9zM24 31h6v6h-6zM50 17h6v6h-6zM41 61h9v9h-9zM6 53h6v6H6z"/>
+<path fill="#222" d="M13 25h11v11H13zM38 12h10v9H38zM25 44h12v10H25z"/>
+</pattern></defs>
+<path fill="#f1ead8" d="M0 0h1200v300H0z"/>
+<text x="34" y="142" font-size="64" font-weight="bold" font-family="Arial,sans-serif" letter-spacing="-3" fill="#212c37">Computer Vision Lab</text>
+<text x="40" y="201" font-size="32" font-family="Arial,sans-serif" fill="#72533d">Denoising handwritten digits</text>
+<g transform="translate(657 54)">
+<path fill="#1d2124" d="M0 0h192v192H0zM293 0h192v192H293z"/>
+<use xlink:href="#seven" opacity=".75"/><rect width="192" height="192" fill="url(#noise)"/>
+<use xlink:href="#seven" x="293"/>
+<path d="M215 96h53l-18-18m18 18-18 18" fill="none" stroke="#a44526" stroke-width="8"/>
+</g></svg>
